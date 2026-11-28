@@ -1035,6 +1035,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-11-28 18:42 | ES | B perforar (tarde) | oficios-digitales/guias-cricut/tarjetas-popup-papeleria | en curso | en curso | en curso |
 | 2026-11-28 18:40 | EN | B perforar (tarde) | manualidades/svg-cricut-laser | en curso | en curso | en curso |
 | 2026-11-28 18:36 | BR | B perforar (tarde) | oficios/manual-eletricista-residencial | en curso | en curso | en curso |
 | 2026-11-28 06:45 | ES | B perforar (mañana) | oficios-digitales/guias-cricut/laser-cnc-archivos | 6 subnichos × 5 kw CO/ES (30, 60 consultas) + ALL en 1 cero + 9 sondas de destino con ALL (MX ×2, IT ×3, FR, RO, PT ×2) + Croba IT con ALL; ~30 páginas contadas (3 subagentes de lectura + re-conteo propio de Academia Técnica Online CO/MX y Emprender y elevarse CO) | 2 tarjetas (Academia Técnica Online, Emprender y elevarse), 6 señales | profundo, con 6 hijos superficial; 4 filas de operadores; 1 fila de trampas |
