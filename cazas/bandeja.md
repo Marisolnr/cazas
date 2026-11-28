@@ -839,6 +839,25 @@ EN 2026-11-09 (mañana): nada que pase la vara; se barrió workbook pdf, study g
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Manual Visual do <oficio> · R$ 37,90» (fábrica de manuales visuales por oficio: gestor de flota, costura industrial, encofrado y armadura, instalador solar, camionero) — Ideias Práticas BR · `oficios/manual-eletricista-residencial` → `energia-solar` · 2026-11-28 (tarde) · sesión BR
+- **Qué es:** un mismo molde, «Manual Visual do <oficio>», vendido a R$ 37,90 (Gestor de Frota a R$ 47,90), con el precio en el título del ad. Hoy corre 5 SKUs de oficios: Gestor de Frota, Regulagem da Costura Industrial, Fôrma e Ferragem, Instalador de Energia Solar y Caminhoneiro. Formato digital (manual visual); el contenido exacto no se ve por API.
+- **Por qué es ganador:** cohorte 7+/activos **34/≥50 en BR** (56 est., re-conteo propio); 27 en SKUs que se trabajan (un SKU de rubro excluido no se cuenta). Gestor de Frota tiene **10 en cohorte con el mismo título** en una sola tanda, y Costura Industrial 8. Escalonado en 6 fechas, del 14-11 al 26-11, con tanda nueva de solar hace 3 d: operador vivo que lanza un oficio nuevo cada pocos días. Página de marca, sin cara. Cohorte joven: el ad más viejo tiene 14,7 d.
+- **Qué hacer:** modelar la fábrica, no un SKU: «el manual visual de tu oficio» a precio de impulso, empezando por gestor de flota y costura industrial, que son los que más sostiene. Destino sugerido **Portugal** (validado, mismo idioma: se pasa a PT-PT y euros). Con ALL, `gestor de frota` en PT solo trae software y alquiler, ningún manual. México queda para después y sin el solar: con ALL ya hay operadores BR vendiendo solar en español (Instalador Solar, Atril Estudio). Ángulo: «todo lo que tu oficio pide, en un manual que se entiende de un vistazo».
+- **Ads Library:** [BR · Ideias Práticas](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1456766554178326&search_type=page&media_type=all) · [Costura Industrial 14,7 d](https://www.facebook.com/ads/library/?id=2667112087076425) · [Gestor de Frota 10,7 d](https://www.facebook.com/ads/library/?id=29414363144864230) · [Solar 12 d](https://www.facebook.com/ads/library/?id=2089219948394136)
+- **Landing:** embudo no verificado desde la nube (la API no da la URL). En la PC hay que verificar el checkout, qué trae cada manual (PDF o app) y la escalera.
+- Score 1/4 (volumen ≥50; longevidad 14,7 d; 10 ads con el mismo título; hueco PT confirmado solo en gestor de flota) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día BR (2026-11-28, tarde · manual-eletricista-residencial)**
+- Mapaclpladder (1253942927808210): en BR 25/26 («CLP e Ladder Visual 2026™ — +200 Mapas Visuais», R$ 37), 62,7 d, 7 fechas, sigue lanzando. Ya tiene tarjeta ES del 16-11: el mismo producto corre también en Brasil.
+- Edgar Projetos (888334494352521): 10/35, justo en la vara, pero 30 títulos son «👉 Acesse agora»: oferta y precio invisibles (esquemas y comandos eléctricos). Rota y sostiene ~10 desde el 11-11. Verificar en la PC; re-medir 2026-12-05.
+- Tudo para Eletricista (777047315485573): 9/41, «ACESSO VITALÍCIO», 8 fechas, 30 d: a 1 de la vara y sin oferta visible. Re-medir 2026-12-05.
+- Francisco Eletricista (1020999811104129): 18/18 con 219 d y 9 fechas, pero «6300+ Alunos» y «Bônus Grátis»: probable persona o curso. Ver el snapshot en la PC.
+- Antônio Ferreira (1258204817383298): 20/≥50, app de presupuesto por audio (R$ 97 → R$ 37): SaaS, no PDF.
+- Packs & Moldes Pro (1227856100409706): 26/26 sin ads nuevos en ~75 d: zombi confirmado.
+- Marina cardozo (1019209551268731): 3/27, «Off Grid: 101 Projetos Práticos»; 20 ads cumplen 7 d mañana. Re-medir 2026-12-01.
+- Ola de lanzamientos de electricidad de 0-4 d sin cohorte: Elétrica Residencial PRO, André Eletricista (R$ 19,90), Academia do Eletricista, Estude Visual, Mariana Ferreira, Roberto Ferreira, Comando Destravado.
+
 ### 🎯 «Ensine seu filho a participar do culto» (kit de actividades para que el niño acompañe el culto) — Pedagogia Com Cristo BR · `educacao/atividades-prontas-professores/datas-e-escola-dominical/devocional-culto-infantil` · 2026-11-28 · sesión BR
 - **Qué es:** kit de actividades para que los hijos participen del culto, sin distraerse. La misma página vende «Ensine disciplina usando a Bíblia» y acaba de lanzar «Organize sua vida». Sondas por página: `atividades` 12, `pdf` 0. El formato (imprimible o físico) y el precio no se ven por API.
 - **Por qué es ganador:** cohorte 7+/activos **14/18 en BR**, completa (re-conteo propio). La oferta del culto tiene **12 en cohorte con el mismo título**, en tandas del 07-11 (21 d) y del 14-11 (14 d), y no apagó nada. Hay 4 ads nuevos del 27-28/11 (operador vivo). Página de marca, sin cara. Cohorte joven: el ad más viejo tiene 21 d.
