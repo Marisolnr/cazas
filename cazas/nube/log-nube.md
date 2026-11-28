@@ -34,3 +34,5 @@
 - 2026-11-27 18:36 BR (tarde): WebFetch de alanaeduca.com.br bloqueado (permiso no respondido, PROVENANCE_REQUIRED); la API devolvió solo `ad_creative_link_title` (sin cuerpo ni URL).
 - 2026-11-28 06:45 ES (mañana): HEAD desprendido con `main` local viejo (057ab98) al arrancar; push «en curso» rechazado 3 veces, resuelto con `git checkout -B main HEAD` + upstream. La API devolvió solo `ad_creative_link_title` (sin cuerpo ni URL): ningún embudo verificable.
 - 2026-11-28 EN (mañana): push inicial rechazado porque el clon quedó en HEAD separado; resuelto con `git push origin HEAD:main` + `git checkout -B main`.
+
+- 2026-11-28 18:45 ES (tarde): el clon arrancó con HEAD detached y `main` local viejo; el push «en curso» se rechazó 3 veces (non-fast-forward) hasta re-apuntar `main` a HEAD (`git branch -f main HEAD && git checkout main`). Sin pérdida.

@@ -1647,6 +1647,16 @@ BR 2026-11-10 (mañana): nada que pase la vara; se barrieron los 7 operadores BR
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-11-28 (tarde · B perforar `oficios-digitales/guias-cricut/tarjetas-popup-papeleria`): nada que pase la vara; se barrió tarjetas pop-up / 3D, tarjetas de felicitación imprimibles, scrapbooking, origami y sobres, lettering y caligrafía, flores y decoración de papel (30 kw × CO/ES + ALL en 8 ceros).
+
+**Señales del día ES (2026-11-28, tarde · B perforar `tarjetas-popup-papeleria`)**
+- Neutral Nature (919376131265589): ES **50/50 visibles (60 est., piso)**, 8 fechas (31-10 → 19-11) · CO 11/11; «300 tarjetas pop-up para imprimir» en el 100 % de los títulos. Sin ads nuevos desde el 19-11. Ya tuvo tarjeta (10-11); sigue sin rival en el nodo.
+- Cofre de cursos (1274791699050244): creció a **ES 16/19 · CO 11/14** (5 y 4 fechas, 30-10 → 24-11), «Borda en papel desde hoy» ×14. Ya tuvo tarjeta (26-11, → FR).
+- Scrapbooking (1174682919065149): **8/17** CO=ES (re-conteo propio), 8 fechas (04-11 → 27-11), «30 proyectos para imprimir», «El álbum de la familia», USD, voseo. Escalando, a 2 de la vara: re-medir 2026-12-03.
+- Papelia Digital (1317507958101998): «160+ Agendas 2027 en un solo pack, desde US$14,99, acceso al instante», reventa sin inventario. 9/9 CO=ES pero una sola fecha (01-11): posible zombi.
+- Lanzamientos navideños sin cohorte: Blessedc-co ES 0/22 (desde 23-11), «Dulce Navidad: 53 moldes para imprimir» (Recetas, CO 0/5, de hoy), Creativa Store CO 0/7.
+- Hueco de vendedor en CO/ES: origami en PDF (`origami PDF` 1/1, `origami diagramas` 0 con ALL) y flores de papel como plantilla (las keywords están tomadas por short-dramas).
+
 ### 🎯 «+2.000 Planos de Cajas Acústicas» para armar parlantes, subwoofers y cine en casa — Academia Técnica Online CO·ES·MX · `oficios-digitales/guias-cricut/laser-cnc-archivos` → `carpinteria-planos` · 2026-11-28 · sesión ES
 - **Qué es:** biblioteca digital de planos de cajas acústicas («+2.000 Planos de Cajas Acústicas»). Desde el 20-11 lo vende también por avatar, con un título por cada uno: cajas para auto, gabinetes para bajo, monitores de estudio, cine en casa, torres de sala, cajas portátiles, PA, «Planos para Carpinteros» y «Tu Primer Proyecto de Audio». Cobra en USD. La API no muestra el precio.
 - **Por qué es ganador:** cohorte 7+/activos **CO 30/30** (re-conteo propio) en un solo page_id, y el mismo arsenal en ES y MX (30/30). Son 3 tandas escalonadas (03, 13 y 20-11) y no apagó ninguna. El ad más viejo lleva 25 d. «+2.000 Planos de Cajas Acústicas» se repite ×20. La página es fantasma (nombre de academia, ningún título con persona). Operador vivo: creó ads el 20-11.
