@@ -36,3 +36,4 @@
 - 2026-11-28 EN (mañana): push inicial rechazado porque el clon quedó en HEAD separado; resuelto con `git push origin HEAD:main` + `git checkout -B main`.
 
 - 2026-11-28 18:45 ES (tarde): el clon arrancó con HEAD detached y `main` local viejo; el push «en curso» se rechazó 3 veces (non-fast-forward) hasta re-apuntar `main` a HEAD (`git branch -f main HEAD && git checkout main`). Sin pérdida.
+- 2026-11-28 18:40 EN (tarde): WebFetch de creativemeadow.com sin permiso desde la nube (PROVENANCE_REQUIRED); embudo sin verificar.

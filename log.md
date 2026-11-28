@@ -175,3 +175,4 @@
 ## [2026-11-28] caza-auto | BR B oficios/manual-eletricista-residencial (tarde) → 1 candidatos a bandeja
 
 ## [2026-11-28] caza-auto | ES B oficios-digitales/guias-cricut/tarjetas-popup-papeleria (tarde) → 0 candidatos a bandeja
+## [2026-11-28] caza-auto | EN B manualidades/svg-cricut-laser (tarde) → 1 candidatos a bandeja
