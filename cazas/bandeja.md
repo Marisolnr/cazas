@@ -26,6 +26,8 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-11-29: domingo de lint de la cola, sin caza ni tarjetas. Hay 57 tarjetas EN pendientes de revisión (la tabla «Revisiones» sigue vacía). Se re-fecharon 43 re-mediciones EN vencidas; 10 páginas sin page_id en Operadores llevan 3 C sin medirse. Detalle en `RAW/cazas-auto/2026-11-29-en-lint-cola.md`.
+
 ### 🎯 Tienda de bundles SVG temáticos + membresía «diseños nuevos cada semana» («Fresh SVG Bundles Every Week», «Pro Lifetime») — Creative Meadow US · GB · `manualidades/svg-cricut-laser` · 2026-11-28 (tarde) · sesión EN
 - **Qué es:** una tienda de archivos SVG de descarga inmediata para Cricut y láser. Vende bundles temáticos chicos, por ejemplo «90's Retro Ornaments – 65 SVG», «Dog Lovers Christmas Ornaments – 170 SVG» y «Christian Ornaments – 52 SVG», más «Laser-Ready SVG Bundles». Encima tiene una membresía Pro sobre un catálogo de «26,000+ SVG designs», que esta temporada ofrece por primera vez en versión de por vida («FIRST TIME EVER: Pro Lifetime!»). En USD; la API no muestra el precio.
 - **Por qué es ganador:** **29/31 en cohorte en US** (re-conteo propio, con la página entera visible) y 10/10 en GB. Tiene 14 fechas de creación entre el 27-04 y el 22-11; el ad más viejo lleva **215 días** y el operador sigue vivo (ads del 20 y del 22-11). Es una página de marca, sin persona. El 25-11 tenía 20/34. A diferencia de los megapacks de 150 mil o 1 millón de archivos de reventa (Craftify, CraftFiles), vende colecciones chicas y propias, con un flujo semanal.
