@@ -1060,6 +1060,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-11-29 06:41 | ES | lint de la cola (domingo) | — (nodos ES/CO + operadores hispanos) | — (sin búsquedas) | en curso | — |
 | 2026-11-29 06:38 | EN | lint de la cola (domingo) | — (nodos EN + operadores EN) | — (sin búsquedas) | en curso | — |
 | 2026-11-29 06:35 | BR | lint de la cola (domingo) | — (164 nodos BR + 105 operadores BR) | — (sin búsquedas) | 0 nodos > 30 d, 0 🟡; 39 re-mediciones vencidas sin re-sellar (los C del 24 y 27-11 midieron pero no cambiaron la fecha): 14 medidas → C del 04-12, Caeli y Sinapse Visual en 0 con ALL → 04-12 (si siguen en 0 decide Marisol), 5 flojas → 11-12, Revistinhas a mensual (27-12), Cozinhanoprato alineado (20-12), 10 sin medir → C del martes 01-12 (Estante, Guia dos Desorganizados y Campo Vibracional sin page_id: buscar por nombre); próximo B: `oficios/manuais-visuais-oficios` (virgen 28-11) | sin cambios de estado |
 | 2026-11-28 18:42 | ES | B perforar (tarde) | oficios-digitales/guias-cricut/tarjetas-popup-papeleria | 6 subnichos × 5 kw CO/ES (30, 60 consultas) + ALL en 8 ceros; ~20 páginas contadas (3 subagentes de lectura + re-conteo propio de Scrapbooking y Papelia Digital) | 0 tarjetas, 6 señales | profundo, con 6 hijos superficial; 1 fila de trampas |
