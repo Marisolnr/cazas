@@ -1668,6 +1668,8 @@ BR 2026-11-10 (mañana): nada que pase la vara; se barrieron los 7 operadores BR
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+ES 2026-11-29: domingo de lint de la cola, nada que pase la vara; no se barrió nada. Hay 45 tarjetas ES pendientes de revisión; 20 re-mediciones vencidas (25-28/11): 5 re-fechadas al 07/10-12, 5 operadores fuera de CO/ES o apagados a mensual (26/27-12), el resto al C del lunes 30-11 (detalle en `RAW/cazas-auto/2026-11-29-es-lint-cola.md`).
+
 ES 2026-11-28 (tarde · B perforar `oficios-digitales/guias-cricut/tarjetas-popup-papeleria`): nada que pase la vara; se barrió tarjetas pop-up / 3D, tarjetas de felicitación imprimibles, scrapbooking, origami y sobres, lettering y caligrafía, flores y decoración de papel (30 kw × CO/ES + ALL en 8 ceros).
 
 **Señales del día ES (2026-11-28, tarde · B perforar `tarjetas-popup-papeleria`)**
