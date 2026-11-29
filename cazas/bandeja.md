@@ -856,6 +856,8 @@ EN 2026-11-09 (mañana): nada que pase la vara; se barrió workbook pdf, study g
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-11-29: domingo de lint de la cola, sin caza ni tarjetas. Hay 55 tarjetas BR pendientes de revisión (la tabla «Revisiones» sigue vacía). Se re-fecharon 39 re-mediciones BR vencidas; Caeli y Sinapse Visual dieron 0 con ALL el 27-11 (página desaparecida). Detalle en `RAW/cazas-auto/2026-11-29-br-lint-cola.md`.
+
 ### 🎯 «Manual Visual do <oficio> · R$ 37,90» (fábrica de manuales visuales por oficio: gestor de flota, costura industrial, encofrado y armadura, instalador solar, camionero) — Ideias Práticas BR · `oficios/manual-eletricista-residencial` → `energia-solar` · 2026-11-28 (tarde) · sesión BR
 - **Qué es:** un mismo molde, «Manual Visual do <oficio>», vendido a R$ 37,90 (Gestor de Frota a R$ 47,90), con el precio en el título del ad. Hoy corre 5 SKUs de oficios: Gestor de Frota, Regulagem da Costura Industrial, Fôrma e Ferragem, Instalador de Energia Solar y Caminhoneiro. Formato digital (manual visual); el contenido exacto no se ve por API.
 - **Por qué es ganador:** cohorte 7+/activos **34/≥50 en BR** (56 est., re-conteo propio); 27 en SKUs que se trabajan (un SKU de rubro excluido no se cuenta). Gestor de Frota tiene **10 en cohorte con el mismo título** en una sola tanda, y Costura Industrial 8. Escalonado en 6 fechas, del 14-11 al 26-11, con tanda nueva de solar hace 3 d: operador vivo que lanza un oficio nuevo cada pocos días. Página de marca, sin cara. Cohorte joven: el ad más viejo tiene 14,7 d.
