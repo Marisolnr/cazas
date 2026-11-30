@@ -1060,6 +1060,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-11-30 06:41 | ES | C operadores (mañana) | — (operadores ES con re-medición vencida o de esta semana) | en curso | en curso | en curso |
 | 2026-11-30 06:38 | EN | A huella (mañana) | — (huella, US GB) | en curso | en curso | en curso |
 | 2026-11-30 06:36 | BR | B perforar (mañana) | oficios/manuais-visuais-oficios | en curso | en curso | en curso |
 | 2026-11-29 18:41 | ES | lint de la cola (domingo, tarde) | — (verificación de la lint de las 06:41) | — (sin búsquedas) | desde las 06:41 solo entraron las bitácoras BR/EN de la tarde; la lint ES de la mañana sigue vigente, nada nuevo vencido; lunes 30-11: C a la mañana, B tarde sobre `oficios-digitales/guias-cricut/negocio-con-maquina` | sin cambios de estado |
