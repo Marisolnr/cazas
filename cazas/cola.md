@@ -1078,6 +1078,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-11-30 18:42 | ES | B perforar (tarde) | oficios-digitales/guias-cricut/negocio-con-maquina | en curso | en curso | en curso |
 | 2026-11-30 18:37 | EN | B perforar (tarde) | negocios/plantillas-reclamos-veteranos | en curso | en curso | en curso |
 | 2026-11-30 18:36 | BR | B perforar (tarde) | automotivo/guias-pintura-mecanica | en curso | en curso | en curso |
 | 2026-11-30 06:41 | ES | C operadores (mañana) | — (operadores ES con re-medición vencida o de esta semana) | 39 page_ids × CO/ES con `page_ids` (ACTIVE + ALL en los ceros, 3 subagentes de lectura) + `habilidades perdidas` CO/ES + re-conteo propio de 2 + 7 sondas de destino con ALL (IT, PT ×3, RO, MX) | 2 tarjetas (Sofía Ramírez chaquira → PT, Atelio Guides carpeta familiar → MX a confirmar), 7 señales (Clara pasa la vara, 3.ª) | operadores re-fechados; `mostacilla-miyuki` sigue superficial |
