@@ -38,3 +38,4 @@
 - 2026-11-28 18:45 ES (tarde): el clon arrancó con HEAD detached y `main` local viejo; el push «en curso» se rechazó 3 veces (non-fast-forward) hasta re-apuntar `main` a HEAD (`git branch -f main HEAD && git checkout main`). Sin pérdida.
 - 2026-11-28 18:40 EN (tarde): WebFetch de creativemeadow.com sin permiso desde la nube (PROVENANCE_REQUIRED); embudo sin verificar.
 - 2026-11-29 06:40 EN (mañana): mismo HEAD detached con `main` local viejo; el push «en curso» se rechazó 3 veces (non-fast-forward) hasta `git branch -f main HEAD && git checkout main`. Sin pérdida.
+- 2026-11-30 06:41 ES (mañana): mismo HEAD detached con `main` local viejo; push «en curso» rechazado 3 veces hasta `git checkout -B main HEAD`. Sin pérdida. La API de Ads Library solo devolvió títulos (sin cuerpo ni URLs): ningún embudo verificable.
