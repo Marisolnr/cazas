@@ -183,3 +183,4 @@
 ## [2026-11-29] caza-auto | BR lint de la cola (tarde) → 0 candidatos a bandeja
 ## [2026-11-29] caza-auto | EN lint de la cola (tarde) → 0 candidatos a bandeja
 ## [2026-11-29] caza-auto | ES lint de la cola (tarde) → 0 candidatos a bandeja
+## [2026-11-30] caza-auto | BR B perforar oficios/manuais-visuais-oficios → 2 candidatos a bandeja

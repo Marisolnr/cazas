@@ -858,6 +858,33 @@ EN 2026-11-09 (mañana): nada que pase la vara; se barrió workbook pdf, study g
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Manual de Costura Ilustrado» («a sua colinha de costura») — Costureira Prática BR · `oficios/manuais-visuais-oficios` → `costura-industrial` · 2026-11-30 · sesión BR
+- **Qué es:** manual o apostila ilustrada de costura para principiantes, la «colinha» para consultar en medio de la costura. Rota 6 títulos del mismo producto: «Manual visual de costura», «Apostila ilustrada pra aulas de costura», «O fim das dúvidas no meio da costura». Es costura general, no industrial. Formato probable PDF; el precio no se ve por API.
+- **Por qué es ganador:** cohorte 7+/activos **18/23 en BR**, completa (re-conteo propio). El ad más viejo tiene **83 d**. Está escalonado en 5 fechas (08-09 → 24-11), con 10 ads en los últimos 30 d: el operador duplica los ganadores y no apaga los de septiembre. Página de marca, sin cara. El mismo operador ya abrió una hermana en español, Costurera Práctica (806871852519923, BRL, ads del 19 y 24-11).
+- **Qué hacer:** modelar el «manual visual de costura para consultar mientras cosés» como PDF ilustrado de bajo ticket. Destino sugerido **Italia** (validado): con ALL, `manuale cucito` en IT solo trae un curso con cara a 127 € y productos físicos, ningún PDF. Portugal ya no: con ALL aparece Luna di Cromo («140 páginas de costura por 17,90 €», ads del 22-11). Ángulo: «basta dubbi a metà cucitura».
+- **Ads Library:** [BR · Costureira Prática](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=417289674801361&search_type=page&media_type=all) · [83 d](https://www.facebook.com/ads/library/?id=1387343746284957) · [83 d «Manual visual»](https://www.facebook.com/ads/library/?id=1089004713665778) · [~70 d](https://www.facebook.com/ads/library/?id=1063149026512891)
+- **Landing:** embudo no verificado desde la nube (la API no da la URL). En la PC hay que verificar el precio, si es PDF y la escalera.
+- Score 2/4 (longevidad 83 d; escalonado en 5 fechas; volumen 18, bajo 30; hueco IT con ALL) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+### 🎯 «<Oficio> Visual 2026» (Máquinas Pesadas, Diesel, Florestal, Elétrica Auto, Implementos Agrícolas) — AprovaMais BR · `oficios/manuais-visuais-oficios` → `operador-maquinas` · 2026-11-30 · sesión BR
+- **Qué es:** una línea de manuales visuales por oficio de mecánica pesada y agro, «Clique em Saiba Mais e veja tudo que está incluso no Máquinas Pesadas Visual 2026». El SKU que más sostiene es Máquinas Pesadas, seguido por Diesel Visual. El formato (PDF, mapas o app) y el precio no se ven por API. Pauta en USD.
+- **Por qué es ganador:** cohorte 7+/activos **15/38 en BR**, completa (re-conteo propio). El ad más viejo tiene **72 d** (Diesel Visual, 19-09). Está escalonado en **11 fechas** (19-09 → 28-11), con 34 ads en los últimos 30 d: lanza un oficio nuevo cada pocos días (Florestal, Elétrica Auto e Implementos Agrícolas el 25-26/11). Página de marca, sin cara. Mismo molde que Ideias Práticas (tarjeta del 28-11), pero en maquinaria.
+- **Qué hacer:** modelar «el manual visual de la máquina que operás o reparás», empezando por maquinaria pesada y diésel. Destino sugerido **Portugal** (validado): con ALL, `máquinas pesadas visual` en PT no trae ningún vendedor. México solo si se entra ya: con ALL ya hay clones en español de 0-5 d («Sistema Visual de Maquinaria Pesada y Diésel», dos páginas en USD; Oficio Agro y OficioPlus «+2.200 manuales técnicos en tu celular»).
+- **Ads Library:** [BR · AprovaMais](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1301323986387464&search_type=page&media_type=all) · [Diesel 72 d](https://www.facebook.com/ads/library/?id=1470642131541790) · [Máq. Pesadas 32 d](https://www.facebook.com/ads/library/?id=29777681111834878) · [Máq. Pesadas 12 d](https://www.facebook.com/ads/library/?id=1693568998739685)
+- **Landing:** embudo no verificado desde la nube (la API no da la URL ni el body; muchos títulos son «Saiba Mais»). En la PC hay que verificar qué es (PDF, app o mapas), el precio y si «AprovaMais» apunta a exámenes.
+- Score 2/4 (longevidad 72 d; escalonado en 11 fechas; volumen 15; hueco PT con ALL, MX cerrándose) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día BR (2026-11-30, mañana · manuais-visuais-oficios)**
+- Ideias Práticas (1456766554178326): ya tiene tarjeta (28-11). Sigue ≥50 activos; Fôrma e Ferragem 8/8 en cohorte, Caminhoneiro 5; Gestor de Frota a R$ 47,90 y el resto a R$ 37,90; pauta en USD.
+- Mecânica da Costura (105362332468339): 35/35, 74,7 d, pero el producto es invisible («Aprenda a cuidar da sua máquina de costura»): ¿PDF, curso o servicio? Verificar en la PC; re-medir 2026-12-07.
+- Bento (307710515766763): ≥35/≥50, «Apostilas Práticas + Videoaulas», oficio y precio invisibles. Verificar en la PC; re-medir 2026-12-07.
+- Henrique lopes (1331880310005826): 10/42 drywall «+200 projetos + videoaulas R$ 9,90», 10 fechas; página con nombre de persona. Re-medir 2026-12-07.
+- Farmácia Mapeada (105693778467803): ya tiene tarjeta (12-11); sigue creciendo, ≥28/≥50 (est. 172).
+- Ola del molde «Mapas/Guias Visuais de <X>» de 0-3 d sin cohorte: Central do Engenheiro 0/39, Engenharia do Orçamento 0/34 (kits en planilla R$ 19,90-47), Gestão de obra 0/22, Obra boa 0/15, Mapas de Colorimetria 0/6, Marcos Do Áudio 0/7, Mapas Visuais 0/5. Re-medir 2026-12-07.
+- Operador de máquinas (empilhadeira, torno) y oficios de servicio (porteiro, zelador, cuidador, jardineiro): solo escuelas, empleo y servicios; ningún PDF.
+
 BR 2026-11-29: domingo de lint de la cola, sin caza ni tarjetas. Hay 55 tarjetas BR pendientes de revisión (la tabla «Revisiones» sigue vacía). Se re-fecharon 39 re-mediciones BR vencidas; Caeli y Sinapse Visual dieron 0 con ALL el 27-11 (página desaparecida). Detalle en `RAW/cazas-auto/2026-11-29-br-lint-cola.md`.
 
 ### 🎯 «Manual Visual do <oficio> · R$ 37,90» (fábrica de manuales visuales por oficio: gestor de flota, costura industrial, encofrado y armadura, instalador solar, camionero) — Ideias Práticas BR · `oficios/manual-eletricista-residencial` → `energia-solar` · 2026-11-28 (tarde) · sesión BR
