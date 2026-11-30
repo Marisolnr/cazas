@@ -188,3 +188,5 @@
 ## [2026-11-30] caza-auto | ES C operadores → 2 candidatos a bandeja
 ## [2026-11-30] caza-auto | BR B automotivo/guias-pintura-mecanica (tarde) → 1 candidatos a bandeja
 ## [2026-11-30] caza-auto | EN B negocios/plantillas-reclamos-veteranos (tarde) → 1 candidatos a bandeja
+
+## [2026-11-30] caza-auto | ES B oficios-digitales/guias-cricut/negocio-con-maquina (tarde) → 1 candidatos a bandeja
