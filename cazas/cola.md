@@ -1078,6 +1078,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-11-30 18:37 | EN | B perforar (tarde) | negocios/plantillas-reclamos-veteranos | en curso | en curso | en curso |
 | 2026-11-30 18:36 | BR | B perforar (tarde) | automotivo/guias-pintura-mecanica | en curso | en curso | en curso |
 | 2026-11-30 06:41 | ES | C operadores (mañana) | — (operadores ES con re-medición vencida o de esta semana) | 39 page_ids × CO/ES con `page_ids` (ACTIVE + ALL en los ceros, 3 subagentes de lectura) + `habilidades perdidas` CO/ES + re-conteo propio de 2 + 7 sondas de destino con ALL (IT, PT ×3, RO, MX) | 2 tarjetas (Sofía Ramírez chaquira → PT, Atelio Guides carpeta familiar → MX a confirmar), 7 señales (Clara pasa la vara, 3.ª) | operadores re-fechados; `mostacilla-miyuki` sigue superficial |
 | 2026-11-30 06:38 | EN | A huella (mañana) | — (huella, US GB) | 15 huellas × US/GB (30, distintas de las del 09, 12, 16, 19, 23 y 26-11) + 1 sondeo + 5 sondas de destino con ALL (multi-país por page_ids, IT ×2, MX, RO); ~25 páginas contadas con `page_ids` + país (3 subagentes de lectura + 1 de re-conteo con sondas y ALL); WebFetch de `shopsmartdigital.com` sin permiso | 1 tarjeta (Smart Digital + Central Pack), 6 señales | 1 nodo nuevo superficial (`oficios/bibliotecas-visuales-tecnicas-en`); 3 filas de operadores; 1 fila de trampas |
