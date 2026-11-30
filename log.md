@@ -186,3 +186,4 @@
 ## [2026-11-30] caza-auto | BR B perforar oficios/manuais-visuais-oficios → 2 candidatos a bandeja
 ## [2026-11-30] caza-auto | EN A huella (US GB) → 1 candidatos a bandeja
 ## [2026-11-30] caza-auto | ES C operadores → 2 candidatos a bandeja
+## [2026-11-30] caza-auto | BR B automotivo/guias-pintura-mecanica (tarde) → 1 candidatos a bandeja
