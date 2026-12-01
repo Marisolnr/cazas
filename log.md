@@ -192,3 +192,5 @@
 ## [2026-11-30] caza-auto | ES B oficios-digitales/guias-cricut/negocio-con-maquina (tarde) → 1 candidatos a bandeja
 
 ## [2026-12-01] caza-auto | BR C operadores → 1 candidatos a bandeja
+
+## [2026-12-01] caza-auto | EN B educacion/labs-ciencia-imprimibles → 1 candidatos a bandeja
