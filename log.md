@@ -199,3 +199,5 @@
 
 ## [2026-12-01] caza-auto | BR B perforar (tarde) concursos/material-estudo/apostilas-por-cargo → 1 candidatos a bandeja
 ## [2026-12-01] caza-auto | EN B musica/plantillas-manager-artistas (tarde) → 2 candidatos a bandeja
+
+## [2026-12-01] caza-auto | ES B perforar (tarde) deportes/planificacion-entrenadores → 1 candidatos a bandeja
