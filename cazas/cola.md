@@ -1104,6 +1104,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-01 06:40 | EN | B perforar (mañana) | educacion/labs-ciencia-imprimibles | en curso | en curso | en curso |
 | 2026-12-01 06:35 | BR | C operadores (mañana) | — (operadores BR con re-medición vencida o hasta el 03-12) | en curso | en curso | en curso |
 | 2026-11-30 18:42 | ES | B perforar (tarde) | oficios-digitales/guias-cricut/negocio-con-maquina | 6 subnichos × 5 kw CO/ES (30, 60 consultas) + ALL en 3 ceros + 4 sondas de destino con ALL (IT ×2, PT ×2); ~25 páginas contadas (3 subagentes de lectura + re-conteo propio de Organizando Tu Vida CO/MX y multi-país con ALL) | 1 tarjeta (Organizando Tu Vida → IT), 6 señales | profundo, con 6 hijos superficial; 1 fila de trampas |
 | 2026-11-30 18:37 | EN | B perforar (tarde) | negocios/plantillas-reclamos-veteranos | 6 subnichos × 4-6 kw US/GB (~41 kw) + ALL en 4 + 8 sondas de destino con ALL (CA, AU, NZ, GB) + 8 sondas `page_ids` + palabra sobre The VA Claim Map; ~10 páginas contadas (3 subagentes de lectura + re-conteo propio) | 1 tarjeta (The VA Claim Map), 5 señales | profundo, con 5 hijos superficial; 3 operadores a seguir |
