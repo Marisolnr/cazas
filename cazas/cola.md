@@ -1123,6 +1123,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-01 18:44 | ES | B perforar (tarde) | deportes/planificacion-entrenadores | en curso | en curso | en curso |
 | 2026-12-01 18:38 | EN | B perforar (tarde) | musica/plantillas-manager-artistas | en curso | en curso | en curso |
 | 2026-12-01 18:36 | BR | B perforar (tarde) | concursos/material-estudo/apostilas-por-cargo | en curso | en curso | en curso |
 | 2026-12-01 06:41 | ES | A huella (mañana) | — (huella, hispano) | 12 huellas nuevas × CO/ES (24 consultas, 3 subagentes de lectura) + ~38 páginas contadas con `page_ids` + país + re-conteo propio de 3 + 11 sondas de destino con ALL (IT ×3, PT ×3, MX ×3, FR ×2) | 2 tarjetas (Clara → FR, Edu Digital → PT), 7 señales (Bienestar Emocional pasa la vara, 3.ª) | 3 nodos nuevos ES superficial; 5 operadores a seguir; 1 fila de trampas |
