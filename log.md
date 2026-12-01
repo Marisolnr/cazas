@@ -194,3 +194,5 @@
 ## [2026-12-01] caza-auto | BR C operadores → 1 candidatos a bandeja
 
 ## [2026-12-01] caza-auto | EN B educacion/labs-ciencia-imprimibles → 1 candidatos a bandeja
+
+## [2026-12-01] caza-auto | ES A huella → 2 candidatos a bandeja
