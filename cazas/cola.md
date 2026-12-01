@@ -1104,6 +1104,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-01 06:41 | ES | A huella (mañana) | — (huella, hispano) | en curso | en curso | en curso |
 | 2026-12-01 06:40 | EN | B perforar (mañana) | educacion/labs-ciencia-imprimibles | en curso | en curso | en curso |
 | 2026-12-01 06:35 | BR | C operadores (mañana) | — (operadores BR con re-medición vencida o hasta el 03-12) | en curso | en curso | en curso |
 | 2026-11-30 18:42 | ES | B perforar (tarde) | oficios-digitales/guias-cricut/negocio-con-maquina | 6 subnichos × 5 kw CO/ES (30, 60 consultas) + ALL en 3 ceros + 4 sondas de destino con ALL (IT ×2, PT ×2); ~25 páginas contadas (3 subagentes de lectura + re-conteo propio de Organizando Tu Vida CO/MX y multi-país con ALL) | 1 tarjeta (Organizando Tu Vida → IT), 6 señales | profundo, con 6 hijos superficial; 1 fila de trampas |
