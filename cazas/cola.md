@@ -1157,6 +1157,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-02 06:45 | ES | B perforar (mañana) | productividad/plantillas-notion-oficios | en curso | en curso | en curso |
 | 2026-12-02 06:37 | EN | C operadores (mañana) | — (operadores EN con re-medición vencida o hasta el 04-12) | en curso | en curso | en curso |
 | 2026-12-02 06:36 | BR | A huella (mañana) | — (huella, BR) | en curso | en curso | en curso |
 | 2026-12-01 18:44 | ES | B perforar (tarde) | deportes/planificacion-entrenadores | 6 subnichos × 5 kw CO/ES (30, 60 consultas) + ALL en 9 ceros + 8 sondas de destino con ALL (IT, PT, FR, RO, GR ×2, PL, HU) + red 465 por `page_ids` × MX y × GR/HU/PL/CZ/TR; ~45 páginas contadas (3 subagentes de lectura + re-conteo propio de Julien Mercier ES y Miguel Torres CO + 7 sondas `page_ids` + `search_terms`) | 1 tarjeta (red «465 ejercicios en vídeo» → HU), 6 señales | profundo, con 6 hijos superficial; 4 filas de operadores; 1 fila de trampas |
