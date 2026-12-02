@@ -44,3 +44,4 @@
 - 2026-12-01 06:41 ES (mañana): la API de Ads Library volvió a devolver solo títulos (sin cuerpo ni URL): ningún embudo verificable. Un subagente se lanzó con la lista de keywords sin completar y volvió sin correr nada; relanzado.
 - 2026-12-02 06:36 BR (mañana): la API de Ads Library volvió a devolver solo títulos (sin cuerpo ni URL): ningún embudo verificable. Un subagente se lanzó con la lista de huellas sin completar y eligió 6 propias (anotado en el informe).
 - 2026-12-02 18:36 BR (tarde): la API volvió a devolver solo títulos (sin cuerpo ni URL): ningún embudo verificable. Conflicto de rebase en la bitácora de `cazas/cola.md` (las líneas «en curso» de EN y ES del 18:40-18:44), resuelto conservando las dos versiones.
+- 2026-12-02 18:40 EN (tarde): conflicto de rebase con BR en `cazas/cola.md` (bitácora) y `log.md`; resuelto conservando las dos versiones. La API sigue sin cuerpo del ad ni URL (embudos no verificables).
