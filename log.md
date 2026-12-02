@@ -204,3 +204,5 @@
 ## [2026-12-02] caza-auto | EN C operadores → 2 candidatos a bandeja
 
 ## [2026-12-02] caza-auto | BR A huella — → 2 candidatos a bandeja
+
+## [2026-12-02] caza-auto | ES B plantillas-notion-oficios → 1 candidatos a bandeja
