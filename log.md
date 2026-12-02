@@ -206,3 +206,5 @@
 ## [2026-12-02] caza-auto | BR A huella — → 2 candidatos a bandeja
 
 ## [2026-12-02] caza-auto | ES B plantillas-notion-oficios → 1 candidatos a bandeja
+
+## [2026-12-02] caza-auto | BR B resumos-mapas-mentais (tarde) → 1 candidatos a bandeja
