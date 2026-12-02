@@ -1175,6 +1175,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-02 18:44 | ES | B perforar (tarde) | educacion-emocional/actividades-imprimibles | en curso | en curso | en curso |
 | 2026-12-02 18:40 | EN | B perforar (tarde) | negocios/canastas-regalo-plantillas | en curso | en curso | en curso |
 | 2026-12-02 18:36 | BR | B perforar (tarde) | concursos/material-estudo/resumos-mapas-mentais | en curso | en curso | en curso |
 | 2026-12-02 06:45 | ES | B perforar (mañana) | productividad/plantillas-notion-oficios | 6 subnichos × 5 kw CO/ES (30, 60 consultas) + ALL en 6 ceros + 6 sondas de destino con ALL (MX, IT, RO, FR ×2, PT); ~30 páginas contadas (3 subagentes de lectura + re-conteo propio de Claridad y Acción ES, Contratista en Números CO/hispano y Sin Enredos Tools) + 2 búsquedas web | 1 tarjeta (Contratista en Números → PT), 6 señales | profundo, con 6 hijos superficial; 4 filas de operadores; 1 fila de trampas |
