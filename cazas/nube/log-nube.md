@@ -42,3 +42,4 @@
 - 2026-12-01 06:35 BR (mañana): mismo HEAD detached con `main` local viejo; push «en curso» rechazado 3 veces hasta `git checkout -B main HEAD`. Sin pérdida. La API solo devolvió títulos (sin cuerpo ni URLs): ningún embudo verificable.
 - 2026-12-01 06:40 EN (mañana): la API de Ads Library solo devolvió títulos (sin cuerpo ni URLs): ningún embudo verificable; búsqueda web sin la tienda de Early Childhood Plus.
 - 2026-12-01 06:41 ES (mañana): la API de Ads Library volvió a devolver solo títulos (sin cuerpo ni URL): ningún embudo verificable. Un subagente se lanzó con la lista de keywords sin completar y volvió sin correr nada; relanzado.
+- 2026-12-02 06:36 BR (mañana): la API de Ads Library volvió a devolver solo títulos (sin cuerpo ni URL): ningún embudo verificable. Un subagente se lanzó con la lista de huellas sin completar y eligió 6 propias (anotado en el informe).
