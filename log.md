@@ -212,3 +212,4 @@
 ## [2026-12-02] caza-auto | ES B perforar (tarde) educacion-emocional/actividades-imprimibles → 1 candidatos a bandeja
 ## [2026-12-03] caza-auto | BR B perforar concursos/material-estudo/planejamento-cronograma → 0 candidatos a bandeja
 ## [2026-12-03] caza-auto | EN A huella (mañana) → 2 candidatos a bandeja
+## [2026-12-03] caza-auto | ES C operadores (mañana) → 1 candidatos a bandeja

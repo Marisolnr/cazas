@@ -1948,6 +1948,26 @@ BR 2026-11-10 (mañana): nada que pase la vara; se barrieron los 7 operadores BR
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Kit Maestro del Constelador™» (kits PDF para terapeutas holísticos) — Lumen Akasha CO · operadores ES · 2026-12-03 · sesión ES
+- **Qué es:** kit en PDF para quien guía constelaciones familiares: «3 tomos + 5 bonos», «263 páginas para preparar y guiar tus sesiones» (Tomo I · La sesión profesional · Tomo II · Atlas de 48 dinámicas · Tomo III · Cuando el campo no se mueve). La misma página vende kits hermanos para registros akáshicos («3 tomos + 6 bonos en PDF»), Medicina China («6 ramas de la MTC, un solo kit»), talleres («80 dinámicas listas para usar») y biodescodificación. Cobra en USD. Precio n/v.
+- **Por qué es ganador:** cohorte 7+/activos **CO 28/36** en un solo page_id (re-conteo propio; era 23/44 el 01-12) · ES ≥27/50 (59 est., piso). Los 11 ads del Constelador son del 08-11 (25 d) y no apagó ninguno. Sumó tandas el 19, 23, 25, 26 y 30-11 y el 03-12 (un SKU nuevo cada pocos días). Marca de concepto, sin persona. Ya tradujo el kit al francés y al alemán.
+- **Qué hacer:** modelar tal cual: kit PDF «herramientas del terapeuta» por rama (constelaciones primero, después akáshicos y MTC), con el ángulo «deja de improvisar en tus sesiones». Destino sugerido: **Portugal** (validado). Con ALL, `constelações familiares PDF` PT solo trae formaciones (Terapias de Luz) y un baralho (Formula DG), sin kit PDF. Es una sola keyword, así que el hueco es provisorio. Italia no: Núcleo Educativo Digital lanzó hoy el molde en italiano («La tua costellazione, sul tuo tavolo»).
+- **Ads Library:** [CO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=476060365588167&search_type=page&media_type=all) · los más viejos: [08-11 «Deja de improvisar en tus sesiones»](https://www.facebook.com/ads/library/?id=1734132084352371) · [08-11 «Kit Maestro del Constelador™ · 3 tomos + 5 bonos»](https://www.facebook.com/ads/library/?id=2081638042556647) · [08-11 Tomo I-III + 5 bonos](https://www.facebook.com/ads/library/?id=3696078417224380)
+- **Landing:** la API no trae URL. Embudo no verificado desde la nube: verificar en la PC antes de decidir (precio, checkout, escalera).
+- Score 3/4 (volumen 28; longevidad 25 d; catálogo que suma SKU; embudo n/v) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API). Detalle en `RAW/cazas-auto/2026-12-03-es-C-operadores.md`.
+
+**Señales del día ES (2026-12-03 · C operadores)**
+- Emprende con Alma (707148429148795): **CO 15/25**, 14 fechas, 57 d, COP. «PDF» 14, «Dios» 12 y WhatsApp 25/25: devocional en PDF por WA, pero ningún título dice qué vende. Pasa en número; ver el snapshot 1812821073223224 en la PC.
+- Alma con Fe (1252447024629943): CO 10/18, 43 d, 7 fechas, justo en la vara. «Chatea con nosotros» ×12: producto invisible (el pesebre de adviento ya no aparece). Ver en la PC.
+- Clara - Loncheras Saludables, tarjeta del 01-12: CO 36/41 · ES 40/48, 21 d. Sigue firme.
+- Cofre de cursos (tarjeta → FR): CO 14/14 · ES 19/19, 31 d, sin tandas nuevas desde el 24-11.
+- Energía Rentable: CO ≥50/50 (72) · ES ≥50/50, 56 d. Sigue invisible por API («Comenta "Yo Quiero"»): verificar en la PC.
+- Neutral Nature: CO apagó todo (último 22-11); ES 19/38 con tandas nuevas del 30-11 al 03-12.
+- Mapasyresumenes: CO 18/24 (Procuraduría + «Concurso Docente 2027» a COP 31.900); en ES relanzó «Policía Nacional 2027» a 6,90 € (02-12, 0/3).
+- Edu Digital: CO 10/≥50 · ES 20/≥50. La serie «6 libros en PDF» suma El Arte de Amar, La Mente del Samurái, del Psicólogo y del Científico.
+- Se apagaron o relanzaron (sin cohorte): Impulsar Digital 1/3, LaOfi (ES 0 activos; CO relanzó hoy «Método LAOFI», en primera persona), Elena Río 0/14, Regarte, Atril Estudio, Maku y Estudia Sencillo (cohortes detrás del tope de 50).
+
 ### 🎯 «14 cuadernos para sanar» (las 5 heridas emocionales) — Sofi Restrepo CO · `educacion-emocional/actividades-imprimibles` → `adultos-diario-emocional` · 2026-12-02 (tarde) · sesión ES
 - **Qué es:** 14 cuadernos en PDF para sanar las «5 heridas» emocionales de la infancia, con un gancho tipo test: «¿Cuál de las 5 heridas es la tuya? 🧭». Se vende por WhatsApp: «PDF», «WhatsApp» y «cuadernos» aparecen en el texto de 27-28 de los 28 ads. Cobra en COP. La API no muestra el precio (piso n/v).
 - **Por qué es ganador:** cohorte 7+/activos **CO 12/28** en un solo page_id (re-conteo propio). Tiene 8 tandas (07, 09, 12, 13, 21, 24 y 28-11, y 01-12) y no apagó ninguna. Ad más viejo: 25 d. Subió 15 ads el 01-12. En la cohorte, 11 de 12 llevan el mismo título. No pauta en ES ni en MX: es una sola página de Colombia.
