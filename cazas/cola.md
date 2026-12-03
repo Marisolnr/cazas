@@ -1205,6 +1205,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-03 06:41 | ES | C operadores (mañana) | — (operadores ES) | en curso | en curso | en curso |
 | 2026-12-03 06:40 | EN | A huella (mañana) | — (huella, US GB) | en curso | en curso | en curso |
 | 2026-12-03 06:40 | BR | B perforar (mañana) | concursos/material-estudo/planejamento-cronograma | en curso | en curso | en curso |
 | 2026-12-02 18:44 | ES | B perforar (tarde) | educacion-emocional/actividades-imprimibles | 6 subnichos × 5 kw CO/ES (30, 60 consultas) + ALL en 5 ceros + 6 sondas de destino (MX ×2, PT ×2 con ALL, IT ×2 con ALL); ~30 páginas contadas (3 subagentes de lectura + re-conteo propio de Sofi Restrepo, Cami Lopez y Natália Soares + 12 sondas sobre página) | 1 tarjeta (Sofi Restrepo → PT), 7 señales | profundo, con 6 hijos superficial; 3 operadores a seguir; 1 fila de trampas |
