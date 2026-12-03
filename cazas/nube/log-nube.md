@@ -46,3 +46,4 @@
 - 2026-12-02 18:36 BR (tarde): la API volvió a devolver solo títulos (sin cuerpo ni URL): ningún embudo verificable. Conflicto de rebase en la bitácora de `cazas/cola.md` (las líneas «en curso» de EN y ES del 18:40-18:44), resuelto conservando las dos versiones.
 - 2026-12-02 18:40 EN (tarde): conflicto de rebase con BR en `cazas/cola.md` (bitácora) y `log.md`; resuelto conservando las dos versiones. La API sigue sin cuerpo del ad ni URL (embudos no verificables).
 - 2026-12-02 18:44 ES (tarde): la API sigue devolviendo solo títulos (sin cuerpo ni URL): embudos no verificables; precio y WA salen de sondas `search_terms` sobre página.
+- 2026-12-03 06:40 EN (mañana): la API sigue devolviendo solo títulos (sin cuerpo ni URL): embudos no verificables; Photzy confirmado como digital por reseña de terceros (WebSearch + WebFetch).
