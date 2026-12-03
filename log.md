@@ -216,3 +216,5 @@
 ## [2026-12-03] caza-auto | BR B perforar (tarde) concursos/material-estudo/legislacao-lei-seca → 2 candidatos a bandeja
 ## [2026-12-03] caza-auto | BR B perforar (tarde, 2ª corrida) concursos/material-estudo/por-avatar-professor-saude → 1 candidatos a bandeja
 ## [2026-12-03] caza-auto | EN B perforar (tarde) hogar/conversion-van-guias → 1 candidatos a bandeja
+
+## [2026-12-03] caza-auto | ES B perforar (tarde) hogar/cosmetica-natural-recetas → 1 candidatos a bandeja
