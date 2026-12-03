@@ -1233,6 +1233,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-03 18:40 | EN | B perforar (tarde) | hogar/conversion-van-guias | en curso | en curso | en curso |
 | 2026-12-03 18:36 | BR | B perforar (tarde, 2ª corrida del día) | concursos/material-estudo/por-avatar-professor-saude | en curso | en curso | en curso |
 | 2026-12-03 17:45 | BR | B perforar (tarde) | concursos/material-estudo/legislacao-lei-seca | 6 subnichos × 5 kw BR (30, sin ceros, ALL no hizo falta) + 4 sondas de destino con ALL (PT ×3, MX); ~30 páginas contadas (3 subagentes de lectura + re-conteo propio de Editora Amaral, OAB Ilustrada y Criminal Lab) + 3 búsquedas web | 2 tarjetas (Criminal Lab → PT/MX, OAB Ilustrada → PT test), 6 señales | profundo, con 6 hijos superficial (1 nuevo: lei-seca-para-ia); 2 operadores a seguir; 1 fila de trampas |
 | 2026-12-03 06:41 | ES | C operadores (mañana) | — (operadores ES) | 24 operadores (26 page_ids) × CO/ES ≈ 50 consultas `page_ids` + país, ALL en 8 ceros, 12 sondas `search_terms` sobre página, 2 sondas de destino con ALL (PT, IT); 3 subagentes de lectura + re-conteo propio de Estilismo y Lumen Akasha | 1 tarjeta (Lumen Akasha → PT), 9 señales | sin cambios de estado; 21 filas de operadores re-fechadas; 1 fila de trampas |
