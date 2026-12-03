@@ -210,3 +210,4 @@
 ## [2026-12-02] caza-auto | BR B resumos-mapas-mentais (tarde) → 1 candidatos a bandeja
 ## [2026-12-02] caza-auto | EN B perforar (tarde) negocios/canastas-regalo-plantillas → 1 candidatos a bandeja
 ## [2026-12-02] caza-auto | ES B perforar (tarde) educacion-emocional/actividades-imprimibles → 1 candidatos a bandeja
+## [2026-12-03] caza-auto | BR B perforar concursos/material-estudo/planejamento-cronograma → 0 candidatos a bandeja

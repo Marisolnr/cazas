@@ -980,6 +980,16 @@ EN 2026-11-09 (mañana): nada que pase la vara; se barrió workbook pdf, study g
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-03 (mañana): nada que pase la vara; se barrió `concursos/material-estudo/planejamento-cronograma` en 6 subnichos (cronograma por edital, edital verticalizado, planner concurseiro, planilhas/Notion, método/guías, avatar trabalha/mães), 31 keywords BR + 4 sondas de destino con ALL.
+
+**Señales del día BR (2026-12-03, mañana · planejamento-cronograma)**
+- A Concurseira (1188944594305868): 25/39, 49,9 d, ~10 fechas, vivo, USD. Pasa la vara en número, pero los títulos son solo «⭐ 4.9/5.0» y el nombre puede ser persona. Sondas: `PDF` 37/39, `mapas` 7, `cronograma` 2: PDF de estudio para concursos, no curso. Mirar en la PC: si no hay cara y el PDF se identifica, es tarjeta → Colombia (test; `guía concurso CNSC PDF` CO = 5 con ALL, 3 testers débiles).
+- Certiva Concursos (1312360308622118): ~85/269 en cohorte por sonda (lote «Apostila Ijuí/RS R$27,90» de 7,0 d). Fábrica por edital, molde que ya tuvo dos tarjetas: no se repite.
+- Caderno Mapeado (106933371867327) ≥20/98, 44 d, R$97, y Gabaritei (870903229450408) 16/40, 72 d, corren los mismos concursos con los mismos títulos («revise em 1 dia / estude em 30 dias»): probablemente un operador con dos páginas. Re-medir 2026-12-09.
+- Enfermagem Resumida (101093207914538): ≥40/155, «Estude apenas 1 hora por dia» (EBSERH), hermana de Farmácia Mapeada (ya tarjeta). El 20-11 era carnada de curso: verificar en la PC.
+- El nodo no da planner/cronograma suelto: el producto exacto (Método Aprova 90, «Cronograma 90 dias R$19,90») tiene 3 ads. El cronograma viaja dentro de la apostila por edital.
+- Italia ya está tomada por el molde brasileño: fábricas «La Mappa <concorso> 2027» (USD) y «Concorsi in Mappe» (BRL), con ALL 353 y 3.630.
+
 ### 🎯 «O direito do Trabalho revisado e Esquematizado» (PDF de +130 páginas de Derecho del Trabajo esquematizado) — Direito do Trabalho 10X BR · `concursos/material-estudo/resumos-mapas-mentais` → `direito-disciplinas` · 2026-12-02 (tarde) · sesión BR
 - **Qué es:** un solo PDF de Derecho del Trabajo «revisado y esquematizado», de más de 130 páginas. Un título se repite en 45 de los 48 ads. Los otros 3 dicen «Caderno do Professor | Mais de 130 páginas». Apunta a concursos, OAB y estudiantes de Direito. Precio n/d por API (BRL).
 - **Por qué es ganador:** cohorte 7+/activos **15/48 en BR**, todos visibles. El ad más viejo tiene **64 d** (28-09) y sigue activo. Escalonado en 9 fechas, con 19 ads nuevos hoy: está escalando un solo SKU, no rotando catálogo. Página de marca (tema, no persona). Es el único vendedor de «esquematizado» por materia del nodo con cohorte madura. El resto del nodo (EJ Editora, Mapa do Aprovado, Memoriza-aí) tiene cohortes tapadas o de menos de 7 días.
