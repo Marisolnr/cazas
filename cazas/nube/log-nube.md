@@ -47,3 +47,4 @@
 - 2026-12-02 18:40 EN (tarde): conflicto de rebase con BR en `cazas/cola.md` (bitácora) y `log.md`; resuelto conservando las dos versiones. La API sigue sin cuerpo del ad ni URL (embudos no verificables).
 - 2026-12-02 18:44 ES (tarde): la API sigue devolviendo solo títulos (sin cuerpo ni URL): embudos no verificables; precio y WA salen de sondas `search_terms` sobre página.
 - 2026-12-03 06:40 EN (mañana): la API sigue devolviendo solo títulos (sin cuerpo ni URL): embudos no verificables; Photzy confirmado como digital por reseña de terceros (WebSearch + WebFetch).
+- 2026-12-03 18:35 BR (tarde, 2ª corrida): la rutina BR se disparó dos veces esta tarde (17:42 y 18:35); la 2ª hizo B sobre el siguiente nodo libre (por-avatar-professor-saude). HEAD detached al arrancar, resuelto con `git checkout -B main origin/main`. La API sigue devolviendo solo títulos (sin cuerpo ni URL): embudos no verificables.

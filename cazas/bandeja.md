@@ -1007,6 +1007,23 @@ EN 2026-11-09 (mañana): nada que pase la vara; se barrió workbook pdf, study g
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Cadernos de questões AOCP por cargo» (PDF «pronto para imprimir ou usar no celular») — Bizupremium BR · `concursos/material-estudo/por-avatar-professor-saude` → `saude-questoes-por-banca` · 2026-12-03 (tarde, 2ª corrida) · sesión BR
+- **Qué es:** cuadernillos PDF de preguntas oficiales de una banca (Instituto AOCP), uno por cargo de salud: «+800 Questões de Medicina AOCP — R$ 37,90», «SESA Farmácia +100 questões AOCP oficiais», «Combo de questões AOCP Biomedicina», «Kit Enfermagem SESA/AP – Reta Final AOCP». Precio piso visto: R$ 37,90.
+- **Por qué es ganador:** cohorte 7+/activos **16/16 en BR** (re-conteo propio): ningún ad muerto, escalonado en 6 fechas (24-09, 29-09, 11-10, 18-11, 19-11, 25-11 → 70·65·53·15·14·8 d). Cada SKU nuevo se suma sin apagar los viejos (Biomedicina 70 d ×3, Farmácia 65 d ×2, Medicina 53 d ×2). «Pronto para imprimir ou usar no celular» ×7. Fantasma, sin cara ni nombre de persona.
+- **Qué hacer:** modelar «la banca en un cuadernillo por cargo» con exámenes públicos de salud de otro país. Destino sugerido **Rumania**: con ALL, `grile asistenti medicali` RO = 24 ads y solo Editura Dabomed (libros impresos de grile), MEDSkill (plataforma) y un tester en USD: hay demanda de grile y nadie vende el PDF por examen. **Italia no** (`concorso infermieri quiz` IT con ALL: Mesa Ligera 16,90 €, Studio Facile, Il Concorso in Mappe, Alma Artesana… ya clonado); México ENARM tampoco (≥10 jugadores). Ángulo: «N grile oficiale rezolvate pentru examenul X, gata de printat sau pe telefon».
+- **Ads Library:** [BR · Bizupremium](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=945475275308215&search_type=page&media_type=all) · [×7 «pronto para imprimir»](https://www.facebook.com/ads/library/?id=1150318927596196) · [Medicina R$ 37,90](https://www.facebook.com/ads/library/?id=1582469903925147) · [Biomedicina 70 d](https://www.facebook.com/ads/library/?id=1702088777519698)
+- **Landing:** embudo no verificado desde la nube (la API no da URL ni copy; búsqueda web sin resultados de la marca). En la PC: checkout, si es PDF puro o incluye app, bumps por cargo.
+- Score 2/4 (longevidad 70 d ✓; volumen 16 ✗; duplicación ×7 ✗; hueco RO con ALL ✓) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API). 2ª corrida BR de la tarde del 03-12 (la de las 17:45 ya dejó 2 tarjetas).
+
+**Señales del día BR (2026-12-03, tarde 2ª · por-avatar-professor-saude)**
+- Nutri concursada (103886651029790): 18/18, 5 fechas, 303 d el más viejo, último ad hace 12 d; producto invisible («O segredo dos nutris de alta performance», «Garanta a sua aprovação!») y el nombre sugiere persona: mirar en la PC.
+- Aprovaconcursobb (1067637653109051): 34/≥50 (231 est.), ya tarjeta el 01-12; ahora empuja educação (SEDUC MA/AM desde R$ 32,90 ×8, SEE-SP FGV ×7).
+- Trilha do Estudo (641390105728644): 33/≥50, 66 d, sigue vivo (tarjeta del 17-11, ¿PDF o app?).
+- FlashCards da Enfermeira (107610235602313): 9/16 («Treine para a EBSERH no estilo da FGV» ×8, 43 simulados SUS), a uno de la vara. Re-medir 2026-12-10.
+- Ola EBSERH 2027 sin cohorte: Edital Master 0/43 (R$ 67-147), Bizu de Enfermagem 0/36 («18 livros» R$ 97); tapadas por el tope de 50: Aprova As (264 est.), Concursos Meu Preparatório (414 est.), Resumos Pedagógicos (89 est., R$ 12,90-17). Re-medir 2026-12-10.
+- Mestre dos Concursos (1218136931388570): 11/11 pero todo de 25-07 a 01-08 y nada en 30 d: posible zombi (apostila ACS/ACE).
+
 ### 🎯 «Vade Mecum Criminal para IA» (108 normas penales en Markdown para Claude/NotebookLM) — Criminal Lab BR · `concursos/material-estudo/legislacao-lei-seca` → `lei-seca-para-ia` · 2026-12-03 (tarde) · sesión BR
 - **Qué es:** un corpus digital de 108 normas penales y procesales (con regimentos internos) en Markdown «com vigência», listo para arrastrar a Claude o NotebookLM, para abogados criminalistas («Pare de subir PDF na sua IA», «E se a IA citar lei revogada?», «Sem programação. Só arrastar.»). «Lote de lançamento». Precio n/d por API (BRL).
 - **Por qué es ganador:** cohorte 7+/activos **32/45 en BR** (re-conteo propio). Tandas del 29-10, 30-10 y 01-11 vivas a ~35 d; el 02-12 sumó 13 ads con un solo título: deja vivo lo viejo y escala. Página de marca, sin persona en ningún título. Único operador del molde: nadie más vende «la ley lista para tu IA».
