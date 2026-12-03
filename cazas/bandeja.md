@@ -1007,6 +1007,32 @@ EN 2026-11-09 (mañana): nada que pase la vara; se barrió workbook pdf, study g
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Vade Mecum Criminal para IA» (108 normas penales en Markdown para Claude/NotebookLM) — Criminal Lab BR · `concursos/material-estudo/legislacao-lei-seca` → `lei-seca-para-ia` · 2026-12-03 (tarde) · sesión BR
+- **Qué es:** un corpus digital de 108 normas penales y procesales (con regimentos internos) en Markdown «com vigência», listo para arrastrar a Claude o NotebookLM, para abogados criminalistas («Pare de subir PDF na sua IA», «E se a IA citar lei revogada?», «Sem programação. Só arrastar.»). «Lote de lançamento». Precio n/d por API (BRL).
+- **Por qué es ganador:** cohorte 7+/activos **32/45 en BR** (re-conteo propio). Tandas del 29-10, 30-10 y 01-11 vivas a ~35 d; el 02-12 sumó 13 ads con un solo título: deja vivo lo viejo y escala. Página de marca, sin persona en ningún título. Único operador del molde: nadie más vende «la ley lista para tu IA».
+- **Qué hacer:** modelar el formato con la ley local (son textos públicos): **Portugal (test)** con Código Penal + Código de Processo Penal + legislação avulsa em Markdown; con ALL, `legislação IA` PT trae solo Clear Guides (780 prompts para advogados a 17,90 €, tester de noviembre) e Iura (plataforma): hay prompts, no corpus. Alternativa **México (test)**: con ALL, `leyes inteligencia artificial abogados` = 128, personas («Claude para Abogados») y cursos, ningún corpus. Ángulo: «tu IA cita la ley vigente, no la revogada»; bump: pack de prompts por área.
+- **Ads Library:** [BR · Criminal Lab](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=990556554140638&search_type=page&media_type=all) · [madre 29-10](https://www.facebook.com/ads/library/?id=2075990063120752) · [«108 normas prontas»](https://www.facebook.com/ads/library/?id=1113502301409304) · [tanda 02-12](https://www.facebook.com/ads/library/?id=1037302179414817)
+- **Landing:** embudo no verificado desde la nube (la API no da URL ni copy; búsqueda web sin resultados). En la PC: checkout, precio, si es preventa o entrega inmediata, si cobra actualización (suscripción).
+- Score 1/4 (longevidad 35 d ✗; volumen 32 ✗; duplicación solo en el churn ✗; hueco PT/MX con ALL ✓) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API). Público abogados, no concurseros: el nodo hijo es nuevo.
+
+### 🎯 «OAB Ilustrado: as 17 matérias da 1ª fase em resumos desenhados» — OAB Ilustrada BR · `concursos/material-estudo/legislacao-lei-seca` → `oab-primeira-fase` · 2026-12-03 (tarde) · sesión BR
+- **Qué es:** resúmenes dibujados de las 17 materias de la 1ª fase del examen de la OAB (Exame 49), un solo SKU. Precio n/d por API (BRL).
+- **Por qué es ganador:** cohorte 7+/activos **10/12 en BR** (re-conteo propio), justo en la vara. Más viejo **~42 d** (22-10), escalonado en 6 fechas (22-10, 26-10, 02-11, 07-11 ×6, 14-11, 02-12): deja vivo lo que vende y vuelve a cargar. «A 1ª fase da OAB desenhada» ×5. Fantasma, sin cara. Hay una 2.ª página espejo en USD (1463477056847163, 0/2): no se suma.
+- **Qué hacer:** modelar «el examen de acceso a la Ordem dibujado» en PDF. Destino sugerido **Portugal (test)**, para el exame de acesso à Ordem dos Advogados (estágio): `exame ordem advogados` PT con ALL es matcher roto (short-dramas) y no asoma nadie del nicho, solo Iura (plataforma): verificar el hueco en la PC con keywords PT de la Ordem. Ángulo: «as N matérias em resumos desenhados, revisa em 1 semana».
+- **Ads Library:** [BR · OAB Ilustrada](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1195709313636457&search_type=page&media_type=all) · [×5](https://www.facebook.com/ads/library/?id=1495534052482057) · [título completo](https://www.facebook.com/ads/library/?id=1377038324506240) · [42 d](https://www.facebook.com/ads/library/?id=969071662921654)
+- **Landing:** embudo no verificado desde la nube. En la PC: PDF o impreso, precio, bumps (¿2.ª fase?).
+- Score 1/4 (longevidad 42 d ✗ por poco; volumen 10 ✗; duplicación ×5 ✗; hueco PT provisorio ✓) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día BR (2026-12-03, tarde · legislacao-lei-seca)**
+- Editora Amaral (853350331205167): ≥34/≥50 (271 est.), mapas por edital (TRT, SEFAZ-BA, BACEN…), «Comente "X" que te envio», USD. Fábrica por edital: molde con dos tarjetas ya, no se repite.
+- ELS – Estudo Lei Seca (704322222773937): 23/34, ~436 d, +1.200 mapas de lei seca + 50 h de audio, pero es app de suscripción: valida el formato, no se modela.
+- Revisão de Concursos (2074848115978050): 33/38; 16 de la cohorte son fichas ilustradas (Combo PRF 1.811 fichas ×12) y 17 la app «Caderno Vivo». Mirar en la PC.
+- Livro OAB simplificado (100381853054647): 18/18 pero 2 fechas (posible zombi por API) y «Livro» puede ser físico. Re-medir 2026-12-10.
+- Estudos em Mapa (911460982057988, 68 est.) + Comunidade do Direito (1372082775989794): «todos os artigos da lei explicados artigo por artigo», justo el nodo, sin cohorte visible. Re-medir 2026-12-10.
+- 123passei (109322741722198): 18/24, ~100 d, sigue vivo (tarjeta del 10-11). Saberim (TRT en mapas) cruza 7 d con 9 ads el 04-12. Tribunal Cards 4/4 («lei seca em marca-texto»).
+
 BR 2026-12-03 (mañana): nada que pase la vara; se barrió `concursos/material-estudo/planejamento-cronograma` en 6 subnichos (cronograma por edital, edital verticalizado, planner concurseiro, planilhas/Notion, método/guías, avatar trabalha/mães), 31 keywords BR + 4 sondas de destino con ALL.
 
 **Señales del día BR (2026-12-03, mañana · planejamento-cronograma)**
