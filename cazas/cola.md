@@ -1277,6 +1277,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-04 18:40 | EN | B perforar (tarde) | musica/metodo-por-instrumento | en curso | en curso | en curso |
 | 2026-12-04 18:36 | BR | B perforar (tarde) | psicologia/materiais-psicanalise/estudantes-psicologia | en curso | en curso | en curso |
 | 2026-12-04 06:45 | ES | A huella (mañana) | — (huella, CO ES) | 15 huellas × CO/ES (30 consultas, distintas de las del 10, 13, 17, 20, 24, 27-11 y 01-12; sin ceros) + 3 sondas de destino con ALL (MX, PT, IT) + 2 sondas multi-país por `page_ids`; ~34 páginas contadas (3 subagentes de lectura + re-conteo propio de Recursos Digitales y Misguias) + 1 búsqueda web | 1 tarjeta (Recursos Digitales → PT), 6 señales | 2 nodos nuevos superficial (`contabilidad/plantillas-propuestas-clientes`, `productividad/guias-prompts-ia`); 4 filas de operadores; 1 fila de trampas |
 | 2026-12-04 06:40 | EN | B perforar (mañana) | construccion/plantillas-gestion-obra | 6 subnichos × 5 kw US/GB (60 consultas) + ALL en 3 ceros + 4 sondas de destino (CA/IE/NZ/ZA por page_id, IT y PT con ALL, IE/ZA con ALL); ~22 páginas contadas (3 subagentes de lectura + re-conteo propio de The Designer Builder) | 1 tarjeta (The Designer Builder), 5 señales | profundo, con 6 hijos superficial; 2 operadores a seguir; 1 fila de trampas |
