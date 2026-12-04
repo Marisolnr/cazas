@@ -1023,6 +1023,23 @@ EN 2026-11-09 (mañana): nada que pase la vara; se barrió workbook pdf, study g
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «+45 Defeitos de Pintura Automotiva» (guía visual de defectos de pintura para pintores y funileiros) — Rota de Estudo BR · `automotivo/guias-pintura-mecanica/pintura-funilaria` · 2026-12-04 · sesión BR
+- **Qué es:** una guía digital de un solo SKU con más de 45 defectos de pintura automotiva (diagnóstico y corrección) para pintores, funileiros y aprendices. Precio n/d por API (BRL).
+- **Por qué es ganador:** cohorte 7+/activos **10/12 del SKU en BR** (re-conteo propio), en la vara justa. Más viejo **24 d** (10-11), escalonado en 5 fechas (10-11 ×2, 13-11, 18-11, 25-11 ×6, 01-12 ×2): no apaga lo viejo y recarga cada semana. Curva 8 → 9 → 8 → **10** entre el 24-11 y hoy. Página de marca sin persona (19/33 en total, con un 2.º SKU «Guia de Consumo na Fonte» 9/16).
+- **Qué hacer:** modelar «los N defectos de pintura con foto, causa y corrección» en PDF. Destino sugerido **México**: con ALL, `defectos pintura automotriz` MX·CO·AR·CL·PE (76 est.) trae solo talleres, detailing y fábricas chinas de pintura; nadie vende la guía. Test en **Portugal**: con ALL (74 est.) solo detailing y formaciones presenciales; Studio Facile ya vende «detailing explicado com desenhos» en PT (el formato visual funciona allá). Ángulo: «identificá y corregí cualquier defecto antes de entregar el auto»; bump: tabla de mezclas/tiempos de secado.
+- **Ads Library:** [BR · Rota de Estudo](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1387960597728034&search_type=page&media_type=all) · [24 d](https://www.facebook.com/ads/library/?id=1479520437356146) · [24 d](https://www.facebook.com/ads/library/?id=972386235517573) · [tanda 25-11](https://www.facebook.com/ads/library/?id=2204419740427716)
+- **Landing:** embudo no verificado desde la nube (la API no da URL ni copy; búsqueda web sin la marca). En la PC: checkout, precio, si es PDF o videoaula, bumps.
+- Score 1/4 (longevidad 24 d ✗; volumen 10 ✗ justo; duplicación ×6 en una tanda ✗; hueco MX/PT con ALL ✓) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API). Página seguida desde el 28-11 en modo C.
+
+**Señales del día BR (2026-12-04, mañana · C operadores)**
+- Milagre do Soninho (1348816181658785): 31/37, maduró (antes 0/31); tandas 22, 23 y 25-11 + 01-12, más viejo 12 d, USD. Sueño del bebé, producto invisible (solo el nombre); misma red que Método Ninho Seguro. Ver en la PC. Re-medir 2026-12-11.
+- Florescer Montessori (946222895240283): 34/36, 67 d, 9 fechas, «Tenha acesso imediato!» sin producto visible. Ver en la PC.
+- Segredo da Sobra Lucrativa (1386590984546590): 10/10 en la primera medición, 27 d, 4 fechas, «Clique aqui 👉» sin producto (madera). Prof. Jaci 10/10 («ONLINE», persona).
+- Ya con tarjeta, siguen o crecen: Caeli 32/32 (reapareció tras dar 0 con ALL), AprovaMais 29/38 (de 15), Bíblia Memorização 49/49, Costureira Prática 23/23, Arquivos que encantam 21/35 (suma «Pack Volta às Aulas R$ 47»), Notion Estudos ≥30 (tandas nuevas 25 y 29-11), Domine a Nutrição 14/29, Edufisicavisual 16/45.
+- Ya con tarjeta, se resetean: Alana Educa (tanda nueva desde el 01-12 tapa la vieja), Pedagogia Com Cristo 2/46 (relanzó 44 ads), Tia Juliana 5/29.
+- Sin ads en BR ni con ALL: Diagramação Express, Ana Luiza Barbosa, Sinapse Visual (sigue en 0: decide Marisol) y Educação Infantil Ativa (251422708065072, antes 41/48).
+
 ### 🎯 «Cadernos de questões AOCP por cargo» (PDF «pronto para imprimir ou usar no celular») — Bizupremium BR · `concursos/material-estudo/por-avatar-professor-saude` → `saude-questoes-por-banca` · 2026-12-03 (tarde, 2ª corrida) · sesión BR
 - **Qué es:** cuadernillos PDF de preguntas oficiales de una banca (Instituto AOCP), uno por cargo de salud: «+800 Questões de Medicina AOCP — R$ 37,90», «SESA Farmácia +100 questões AOCP oficiais», «Combo de questões AOCP Biomedicina», «Kit Enfermagem SESA/AP – Reta Final AOCP». Precio piso visto: R$ 37,90.
 - **Por qué es ganador:** cohorte 7+/activos **16/16 en BR** (re-conteo propio): ningún ad muerto, escalonado en 6 fechas (24-09, 29-09, 11-10, 18-11, 19-11, 25-11 → 70·65·53·15·14·8 d). Cada SKU nuevo se suma sin apagar los viejos (Biomedicina 70 d ×3, Farmácia 65 d ×2, Medicina 53 d ×2). «Pronto para imprimir ou usar no celular» ×7. Fantasma, sin cara ni nombre de persona.
