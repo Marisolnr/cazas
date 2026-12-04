@@ -2992,4 +2992,5 @@ ES 2026-11-15: domingo de lint de la cola, sin caza ni tarjetas. Hay 21 tarjetas
 | Fecha | Sesión | Producto | Decisión | A dónde fue |
 |---|---|---|---|---|
 | 2026-12-04 | EN | Plantillas para constructores (The Designer Builder US·GB) | `Idea` → PT · NL · BE | ficha `wiki/productos/kit-presupuesto-obra/` |
+| 2026-12-04 | EN | ídem, tras verificar destinos | `tirar` (🔴) | `descartados.md`: no viaja fuera del hispano |
 | | | | | |

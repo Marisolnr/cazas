@@ -19,3 +19,4 @@ cierra el nicho.
 | (nicho entero: cerrajería) | — | cerrajeria | todos | excluido por el dueño | 🔴 permanente | 2026-11-16 |
 | (nicho entero: reparación de electrodomésticos) | — | reparacion-electrodomesticos | todos | excluido por el dueño | 🔴 permanente | 2026-11-16 |
 | (nicho entero: aires acondicionados / refrigeración) | — | aires-acondicionados-refrigeracion | todos | excluido por el dueño | 🔴 permanente | 2026-11-16 |
+| Kit de presupuesto/propuesta para contratistas (The Designer Builder 355511810985899 · Contratista en Números 1409110152285258) | 355511810985899 · 1409110152285258 | construccion/plantillas-gestion-obra/propuestas-licitacion | destinos EU (PT, NL/BE, SE, PL, CZ, BG, HU, GR, HR, TR, IT, RO, FR) | Designer Builder no es bajo ticket (47-1.487 AUD, fundador visible); una red de traducción probó el molde en ~20 idiomas y apagó casi todo en días: no viaja fuera del hispano. Marisol: «descartalo» | 🔴 permanente (sin plazo dicho) | 2026-12-04 |

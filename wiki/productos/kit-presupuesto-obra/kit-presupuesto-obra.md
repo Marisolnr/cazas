@@ -1,5 +1,5 @@
 ---
-estado: Idea
+estado: descartado (2026-12-04, Marisol: «descartalo»)
 creado: 2026-12-04
 nodo: construccion/plantillas-gestion-obra/propuestas-licitacion
 fuente: US · GB (The Designer Builder) + CO (Contratista en Números)
