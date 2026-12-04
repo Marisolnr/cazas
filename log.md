@@ -225,3 +225,4 @@
 ## [2026-12-04] caza-auto | ES A huella hispano → 1 candidatos a bandeja
 ## [2026-12-04] revisión bandeja | Idea: kit-presupuesto-obra (The Designer Builder + Contratista en Números) → PT · NL · BE
 ## [2026-12-04] revisión bandeja | tirar: kit-presupuesto-obra (no viaja: ~20 clones europeos muertos). Verificados además planilla de boda (no viaja) y 4 candidatos hispanos: solo «465 ejercicios en vídeo» sostiene cohorte en ES/FR/IT/NL
+## [2026-12-04] Idea (local) | mapa-mastil-guitarra-tr: Acordes en Claro viaja (ES/AR/IT/FR/PL) + Música Sin Vueltas TR piano ≥50 en cohorte → guitarra en turco
