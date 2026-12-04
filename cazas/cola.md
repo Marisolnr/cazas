@@ -1260,6 +1260,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-04 06:45 | ES | A huella (mañana) | — (huella, CO ES) | en curso | en curso | en curso |
 | 2026-12-04 06:40 | EN | B perforar (mañana) | construccion/plantillas-gestion-obra | en curso | en curso | en curso |
 | 2026-12-04 06:36 | BR | C operadores (mañana) | — (operadores BR con re-medición vencida o hasta el 05-12) | en curso | en curso | en curso |
 | 2026-12-03 18:45 | ES | B perforar (tarde) | hogar/cosmetica-natural-recetas | 6 subnichos × 5 kw CO/ES (30, 60 consultas) + ALL en 6 ceros + 2 sondas de destino con ALL (PT, IT) + MX; ~20 páginas contadas (3 subagentes de lectura + re-conteo propio de Secretos Naturales con 4 sondas sobre página) | 1 tarjeta (Secretos Naturales → PT), 5 señales | profundo (ES), con 6 hijos superficial; 2 operadores a seguir; 1 fila de trampas |
