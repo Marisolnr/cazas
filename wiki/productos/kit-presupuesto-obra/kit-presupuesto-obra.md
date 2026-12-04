@@ -72,6 +72,18 @@ operadores), RO, FR, CO y el hispano, y los anglo (CA/IE/NZ/ZA, donde The Design
   [CO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1409110152285258&search_type=page&media_type=all) ·
   [«Guía + 4 planillas»](https://www.facebook.com/ads/library/?id=1408814098000696)
 
+## Verificación 2026-12-04 (tarde, a pedido de Marisol)
+
+- **The Designer Builder no es bajo ticket:** su tienda (thedesignerbuilder.com) cobra de 47 a 1.487 AUD por plantilla, muestra al fundador («Josh, fully licensed builder»), vende un curso y un servicio de impresión. Valida la demanda del formato, pero no un front-end barato.
+- **La prueba de bajo precio es Contratista en Números (CO): 30/46**, creció desde 26/39 (02-12); el ad más viejo es del 31-10 (34 d).
+- **Una red de traducción (todo en USD) ya probó el molde en ~20 idiomas y apagó casi todo en días:**
+  - PT: António André («Planilha de Gestão de Obras €7,90», oct-nov) 0 activos; F One 0.
+  - NL/BE: Aurelia Press, 5 ads del 28-11, hoy 0. SE, PL, CZ (Contentivo Lab) y BG (Nova Skills, kit a 16,90 €): probados y apagados entre el 24-11 y el 01-12.
+  - Sobreviven chicos: HU (Aurelia, 8 activos, 3 en cohorte), GR («Έργο με Κέρδος», 9 activos, 1 en cohorte), TR (Aurelia, 7 activos), HR (Aurelia, 2 activos).
+  - Sin rastro (huecos limpios, pero sin prueba de demanda): IL (hebreo), NO (noruego), SK (eslovaco).
+- **Lectura:** PT y NL/BE son cementerios, no huecos. Fuera del hispano, el molde todavía no se sostiene en ningún país.
+- Operadores a vigilar: Aurelia Press 1275090782360694 · Έργο με Κέρδος 1447230668475848 · Contentivo Lab 1334622673068631 · Nova Skills 1233949879806171 · António André 1327558223771937.
+
 ## Próximos pasos
 
 1. Verificar en la PC el embudo de The Designer Builder y de Contratista en Números (precio, formato, contenido).
