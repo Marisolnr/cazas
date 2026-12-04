@@ -2040,6 +2040,23 @@ BR 2026-11-10 (mañana): nada que pase la vara; se barrieron los 7 operadores BR
 
 <!-- TARJETAS-ES: la sesión ES inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Propuesta lista para Contadoras» (plantilla de propuesta de servicios) — Recursos Digitales CO·ES · `contabilidad/plantillas-propuestas-clientes` · 2026-12-04 · sesión ES
+- **Qué es:** plantilla/kit de propuesta comercial para contadoras independientes («Propuesta lista para Contadoras», «Así te respetan tus clientes», «⭐⭐⭐⭐⭐ +200 profesionales ya lo usan»). Producto digital inferido de los títulos; formato exacto y precio n/v (cobra en USD).
+- **Por qué es ganador:** cohorte 7+/activos **CO 36/48** en un solo page_id (re-conteo propio) · ES 28/44 · el ad más viejo tiene 25 d (09-11) · **6 tandas** (09, 15, 18, 23, 27-11 y 02-12) sin apagar ninguna: escalonamiento limpio · el contador social sube con cada tanda (+100 → +150 → +200) · página genérica, sin persona.
+- **Qué hacer:** modelar tal cual en portugués: «Proposta de honorários pronta para contabilistas» (plantilla editable + guion para cobrar sin pedir disculpas). Destino sugerido: **Portugal** (validado). Con ALL, `proposta contabilista` PT solo trae gabinetes de contabilidad y Studio Facile: ningún infoproducto de propuestas → hueco provisorio (1 keyword). México no: sus ads ya se sirven ahí. Ángulo: «que tus clientes respeten tu tarifa».
+- **Ads Library:** [CO](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1233128043210260&search_type=page&media_type=all) · [ES](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&view_all_page_id=1233128043210260&search_type=page&media_type=all) · los más viejos: [09-11 «Propuesta lista para Contadoras»](https://www.facebook.com/ads/library/?id=2362979271171190) · [09-11 «Así te respetan tus clientes»](https://www.facebook.com/ads/library/?id=1118284374294290)
+- **Landing:** no visible por API (sin URL; búsqueda web sin resultado). No se sabe: precio, formato (Word/Canva/PDF), bonos, garantía, escalera.
+- Score 3/4 (longevidad ✓ 25 d en 6 tandas · volumen ✓ 36 · duplicación ✓ · hueco ✓ PT provisorio) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API): verificar en la PC antes de decidir. Detalle en `RAW/cazas-auto/2026-12-04-es-huella-hispano.md`.
+
+**Señales del día ES (2026-12-04 · A huella)**
+- Agendas Creativas LLC (623862570815385): CO 29/≥50 · ES 32/≥50, «+1,850 Agendas 2027 editables en Canva y PowerPoint» para revender, ads desde el 07-07 (~149 d), tanda nueva el 30-11. Es la misma oferta que la tarjeta de Agendas Imprimibles (24-11): segundo operador, más fuerte → el molde sigue escalando.
+- Misguias (1393187080545747): ES 12/12, guías de prompts para usar la IA (EUR), 5 tandas del 17 al 22-11, nada nuevo desde entonces; solo España. Pasa la vara justa pero IT y MX están llenos de cursos de IA. Re-medir 2026-12-11.
+- Gato Funcionario (684008914788113): ES ≥19/≥50, temarios de oposiciones resumidos por suscripción («20 €/mes») + examen resuelto gratis por WhatsApp. Suscripción y atado a España: no es bajo ticket.
+- Automentor360 (108218218978464): CO 12/12 en 2 fechas (14 y 17-11), «Domina Ford 2001-2025 · diagnóstico y programación», formato n/v (probable curso). Re-medir 2026-12-11.
+- Producto invisible con cohorte ≥10: Lidere seu Projeto ES 18/18 (~135 d, títulos vacíos, BRL) · Taller Creativo CO=ES 10/10 (57 d).
+- Ya con tarjeta o señal y siguen: Lumen Akasha CO 29/42 · PlantillasPremium CO=ES 14/14 (bajó de 20/46) · Pack Insta de Impacto CO 13/36 · Ikigai Reborn CO 13/13 en 3 ofertas. La Biblioteca Definitiva De Tejido CO=ES 15/15 en una sola fecha (21-09): posible zombi.
+
 ### 🎯 «+900 remedios naturales en PDF» — Secretos Naturales CO · `hogar/cosmetica-natural-recetas/aromaterapia-remedios` · 2026-12-03 (tarde) · sesión ES
 - **Qué es:** recetario de remedios caseros en PDF («DESCARGA + de 900 remedios en PDF»), vendido por WhatsApp con contraentrega digital («¡Primero recibes y luego pagas!»). Precio: no figura en el copy (sonda `precio` 0/43), COP. Ficha WA: vende un PDF de +900 remedios · dolor: curarse con lo que hay en casa · bonos, contenido exacto y teléfono n/v · escalera n/e.
 - **Por qué es ganador:** cohorte 7+/activos **CO 30/43** en un solo page_id (re-conteo propio) · el ad más viejo tiene 106 d (19-08) · 10 fechas de creación (19-08 → 03-12, 13 ads nuevos hoy): operador vivo · el mismo título ×40 (27 dentro de la cohorte) · WhatsApp en el copy de los 43. Página de concepto, sin persona. Ya abrió MX (tanda del 27-11). ES 0/0.
