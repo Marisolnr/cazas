@@ -49,3 +49,4 @@
 - 2026-12-03 06:40 EN (mañana): la API sigue devolviendo solo títulos (sin cuerpo ni URL): embudos no verificables; Photzy confirmado como digital por reseña de terceros (WebSearch + WebFetch).
 - 2026-12-03 18:35 BR (tarde, 2ª corrida): la rutina BR se disparó dos veces esta tarde (17:42 y 18:35); la 2ª hizo B sobre el siguiente nodo libre (por-avatar-professor-saude). HEAD detached al arrancar, resuelto con `git checkout -B main origin/main`. La API sigue devolviendo solo títulos (sin cuerpo ni URL): embudos no verificables.
 - 2026-12-03 18:40 EN (tarde): la API sigue devolviendo solo títulos (sin cuerpo ni URL): embudo de Labdigital no verificable; WebSearch sin resultados de la tienda.
+- 2026-12-04 18:40 EN (tarde): HEAD detached al arrancar (el `git pull` del cierre empujaba la rama `main` vieja y daba non-fast-forward); resuelto con `git checkout -B main HEAD`. La API sigue devolviendo solo títulos (sin cuerpo ni URL): embudo de Uke Night no verificable.

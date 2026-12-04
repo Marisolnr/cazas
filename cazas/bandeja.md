@@ -26,6 +26,21 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Método de ukelele para adultos principiantes, $67 («Play songs you already know in 3 days», «Three one-hour sessions to your first songs») — Uke Night US · `musica/metodo-por-instrumento` → `ukelele` · 2026-12-04 (tarde) · sesión EN
+- **Qué es:** un método para tocar canciones conocidas en 3 días, en tres sesiones de una hora. Cuesta **$67 USD** («Everything you get for $67 USD») y regala un cancionero navideño en PDF. Lo cobra un operador canadiense (CAD).
+- **Por qué es ganador:** cohorte 7+/activos **12/17 en US** (re-conteo propio, lista completa). En CA y el resto anglo, 16/21. Corre en 5 tandas (22-10, 19-11, 25-11, 03-12 y 04-12) y hay ads de hoy. Los dos más viejos llevan 43 d. La página es una marca, no una persona. En el nodo es el único con 10+ que no está ya en la bandeja.
+- **Qué hacer:** si es grabado, modelarlo como «Ukelele en 3 noches»: 3 videos de una hora, cancionero PDF y tabla de acordes de regalo, a un precio más bajo. Ángulo: «el ukelele que te regalaron en Navidad». Destino sugerido **México**: en `curso ukulele` (MX, con ALL) solo aparecen escuelas presenciales y un curso de $99 pesos. Italia ya tiene un tester (Norma Chester, 18-11).
+- **Ads Library:** [Uke Night US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=105090474275926&search_type=page&media_type=all) · [Uke Night CA](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CA&view_all_page_id=105090474275926&search_type=page&media_type=all) · creativos: [«Everything you get for $67 USD»](https://www.facebook.com/ads/library/?id=2390836658400034) · [«Crowd-tested. Ukulele-checked.», 43 d](https://www.facebook.com/ads/library/?id=1139247558484218)
+- **Landing:** sin verificar desde la nube: el copy no trae URL y la búsqueda web no la encontró. **Ojo con el gate:** «three one-hour sessions» y «same evening, at home» pueden ser videos grabados o una clase grupal en vivo, que queda excluida. Un título va en primera persona («I'd say ukulele»), así que puede haber cara. Verificar en la PC antes de decidir.
+- Score 2/4 (① 12 en cohorte en un page_id ② 5 tandas en 43 d; ③ formato y embudo sin verificar ④ $67, en el borde del bajo ticket) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+Señales del día EN (tarde, 2026-12-04):
+- Music Solved (tarjeta del 25-11, sin decidir): con búsqueda por instrumento sobre la página aparece la cohorte que la vista de 50 tapaba. En GB tiene ≥21 en cohorte (handpan 10/19 y ukelele 11/19, 6 fechas del 21-11 al 03-12). Suma violín, saxo, armónica, oud, sitar, tabla, mandolina, bouzouki y trompeta. Para batería usa el molde «6 Volumes + 5 Bonuses» de Central Pack. La kalimba está apagada. Sigue sin saberse si es membresía o PDF.
+- Amanecer Solutions Global (armónica, «Finally Learn to Play Harmonica!»): 10/15 en US y en GB, pero los 10 son una sola tanda del 27-11 que recién pasó el día 7. Es una página multi-nicho con el molde «5 Books + 5 Bonuses». Re-medir 2026-12-11.
+- Jennifer Mitchell PhD abrió armónica («120+ Lessons»), 6/6 del 25-11. Es la fábrica de currículos con nombre de persona.
+- Kalimba, tongue drum y flauta: no hay infoproducto activo en US/GB. Lo que aparece son tambores y flautas físicas, y los métodos de kalimba están inactivos.
+
 Señales del día EN (mañana, 2026-12-04):
 - Planuppro (tarjeta del 23-11) sigue creciendo: 50/≥50 US (piso) y 45/45 GB, 8 tandas del 15-08 al 26-11. Su destino sugerido, Italia, ya no es hueco: hay plantillas de presupuesto de Mauro Colombo, Pianeta Mestiere, Costruttore Profittevole y Cantiere Sotto Controllo.
 - Shop Plans, «Budget-Friendly House Plans»: 22/22 US y 15/15 GB, pero todo de una sola tanda (13-11), en una página que vende sobre todo planos de soldadura (nicho excluido). Ya lo traduce a IT. No va a tarjeta.
