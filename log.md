@@ -223,3 +223,4 @@
 
 ## [2026-12-04] caza-auto | EN B construccion/plantillas-gestion-obra → 1 candidatos a bandeja
 ## [2026-12-04] caza-auto | ES A huella hispano → 1 candidatos a bandeja
+## [2026-12-04] revisión bandeja | Idea: kit-presupuesto-obra (The Designer Builder + Contratista en Números) → PT · NL · BE

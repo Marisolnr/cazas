@@ -26,15 +26,6 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
-### 🎯 Plantillas para constructores que «ganan obras» (propuesta/presupuesto y «Capability Statement») — The Designer Builder US · GB · `construccion/plantillas-gestion-obra` → `propuestas-licitacion` · 2026-12-04 · sesión EN
-- **Qué es:** plantillas digitales para que un constructor o contratista presente su empresa y cotice: propuesta con presupuesto («Builders Estimates Proposal»), «Capability Statement» (presentación de la empresa para licitar) y un pack «Templates That Actually Win Work», con «Instant Access». Probablemente en Canva. Cobra en AUD (operador australiano). La API no muestra el precio; en Black Friday corre «40 % off · Trusted by 10,000+ Builders».
-- **Por qué es ganador:** cohorte 7+/activos **US 40/40 y GB 40/40** en un solo page_id (re-conteo propio). 32 ads llevan **114 días** (desde el 12-08), con otras tandas el 26-09 y el 25-11, así que el operador sigue vivo. «Templates That Actually Win Work» se repite 15 veces y «Win More Work» 13. Es una página de marca, sin persona en los títulos. Un solo operador.
-- **Qué hacer:** modelarlo en portugués: un kit de plantillas «propostas e orçamentos que ganham obras» más una apresentação da empresa para empreiteiros e pequenas construtoras · destino sugerido **Portugal** · ángulo: «el presupuesto que el cliente firma». Con ALL, `orçamento obra` (ES, 02-12) y `modelos proposta obras` (hoy) solo traen constructoras y maquinaria, sin vendedores de plantillas: hueco provisorio. Italia no: en `modello preventivo edile` ya hay 6+ operadores. Irlanda, Canadá, Nueva Zelanda y Sudáfrica tampoco: el mismo operador entrega sus 40 ads ahí.
-- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=355511810985899&search_type=page&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=355511810985899&search_type=page&media_type=all) · más viejos (12-08): [Capability Statement](https://www.facebook.com/ads/library/?id=2246398872802951) · [Templates That Actually Win Work](https://www.facebook.com/ads/library/?id=27938134052472182) · [Builders Estimates Proposal](https://www.facebook.com/ads/library/?id=1042130218406428)
-- **Landing:** embudo no verificado desde la nube: verificar en la PC el precio y el formato. Dos títulos de setiembre («Canva Templates or Jobdocs?», «The Platform I Use to Win Work») pueden indicar que empuja un software (Jobdocs) o que hay una persona detrás: confirmar que el front-end son las plantillas y que ningún creativo usa una cara.
-- Score 3/4 (① 114 d · ③ título ×15 · ④ PT provisorio) · Decisión: —
-- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API). La API solo devolvió títulos, sin el texto del creativo.
-
 Señales del día EN (mañana, 2026-12-04):
 - Planuppro (tarjeta del 23-11) sigue creciendo: 50/≥50 US (piso) y 45/45 GB, 8 tandas del 15-08 al 26-11. Su destino sugerido, Italia, ya no es hueco: hay plantillas de presupuesto de Mauro Colombo, Pianeta Mestiere, Costruttore Profittevole y Cantiere Sotto Controllo.
 - Shop Plans, «Budget-Friendly House Plans»: 22/22 US y 15/15 GB, pero todo de una sola tanda (13-11), en una página que vende sobre todo planos de soldadura (nicho excluido). Ya lo traduce a IT. No va a tarjeta.
@@ -2991,6 +2982,7 @@ ES 2026-11-15: domingo de lint de la cola, sin caza ni tarjetas. Hay 21 tarjetas
 
 | Fecha | Tarjetas revisadas | `Idea` | `tirar` | `re-cazar` | `profundizar` | Tasa |
 |---|---|---|---|---|---|---|
+| 2026-12-04 | 1 (solo la de The Designer Builder) | 1 | 0 | 0 | 0 | 100 % (n = 1, no mueve la vara) |
 | | | | | | | |
 
 > Tasa = `Idea` / revisadas. Por debajo de 20 % se sube la vara; por encima de 70 % se baja.
@@ -2999,4 +2991,5 @@ ES 2026-11-15: domingo de lint de la cola, sin caza ni tarjetas. Hay 21 tarjetas
 
 | Fecha | Sesión | Producto | Decisión | A dónde fue |
 |---|---|---|---|---|
+| 2026-12-04 | EN | Plantillas para constructores (The Designer Builder US·GB) | `Idea` → PT · NL · BE | ficha `wiki/productos/kit-presupuesto-obra/` |
 | | | | | |

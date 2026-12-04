@@ -9,6 +9,7 @@ Los que Marisol aprobó como `Idea` en una revisión de la bandeja.
 
 | Fecha | Producto | Anunciante | Mercado fuente → destino | Ficha |
 |---|---|---|---|---|
+| 2026-12-04 | Kit de presupuesto y propuesta para contratistas | The Designer Builder (US·GB) + Contratista en Números (CO) | US/GB/CO → PT · NL · BE (flamenco) | [[kit-presupuesto-obra]] |
 | | | | | |
 
 ## Agenda de re-caza
