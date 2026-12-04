@@ -100,6 +100,25 @@ educativas` → casi vacío. Rinden: `plantillas PowerPoint`, `500 plantillas`, 
 Nodos nuevos propuestos para la cola: `contabilidad/plantillas-propuestas-clientes` (superficial, apareció por
 huella), `productividad/guias-prompts-ia` (superficial).
 
+## Profundización a pedido de Marisol (2026-12-04, sesión en vivo)
+
+Pregunta: «¿qué puedo vender y en qué país?». 8 consultas más sobre la oferta de las contadoras:
+- Competencia en hispano: `plantillas contadores` (CO/MX/ES/AR/PE, 68 est.) y `contadoras clientes` (34 est.) no
+  traen ningún clon de Recursos Digitales: packs de Excel (Organizando Con Excel S/10, Nova Digital $75 MXN),
+  despachos y academias. Lo más cercano: ABC Emprendedor (AR, «Definí cuánto cobrás antes del próximo
+  presupuesto», 2 ads). **Hoy es una oferta de un solo operador.**
+- Recursos Digitales con `countries: ["MX"]` devuelve los mismos ids (49 est.): sus ads ya se sirven en LATAM; no
+  hay hueco limpio en hispano.
+- **Portugal: hueco con 3 keywords y ALL.** `proposta contabilista` (90: gabinetes), `modelo proposta honorários
+  contabilidade` (**0**), `contabilista clientes honorários` (26: Vasco Lopes Contabilista Certificado, servicios).
+  Ningún infoproducto para contabilistas.
+- **Rumania: casi vacío** con 1 keyword: `ofertă servicii contabilitate model` ALL = 5 (Bogdan Vaida, IA).
+- **Italia: ocupada en el formato.** `preventivo commercialista modello` ALL = 100: Digital Products
+  (1312166178653406, ~125 ads, fábrica multi-SKU USD) corre «Il preventivo pronto la sera stessa» desde el 13-11
+  (≈11 ads), más «Tariffe Commercialista 730» de arbitraje. No para el primer test.
+
+Veredicto: **ENTRAR → Portugal** (primero), **Rumania** de segundo destino; Italia no.
+
 ## Lo que no se pudo verificar
 - Landing, precio y formato exacto de Recursos Digitales (sin URL en la API; búsqueda web sin resultado).
 - Formato de Misguias, Automentor360, Taller Creativo y Lidere seu Projeto (títulos genéricos o vacíos).
