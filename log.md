@@ -220,3 +220,5 @@
 ## [2026-12-03] caza-auto | ES B perforar (tarde) hogar/cosmetica-natural-recetas → 1 candidatos a bandeja
 
 ## [2026-12-04] caza-auto | BR C operadores — (operadores BR) → 1 candidatos a bandeja
+
+## [2026-12-04] caza-auto | EN B construccion/plantillas-gestion-obra → 1 candidatos a bandeja
