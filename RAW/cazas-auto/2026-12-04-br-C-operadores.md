@@ -95,3 +95,18 @@ Nodos nuevos propuestos para la cola: ninguno.
 ## Lo que no se pudo verificar
 - Cuerpo del ad, URL de landing y precio de todos (API solo da título). Búsquedas web sin la marca Rota de Estudo ni Milagre do Soninho.
 - Productos invisibles: Milagre do Soninho, Florescer Montessori, Biblioteca do Corte, Segredo da Sobra, Prof. Jaci.
+
+## Addendum (caza a pedido de Marisol, 2026-12-04): pintura automotriz por destino
+| Keyword / consulta | País | Estado | Est. | Qué trajo |
+|---|---|---|---|---|
+| `pintura automotiva pdf` | BR | ACTIVE | 150 | escuelas de estética (EEA, Instituto do Polidor), AutoDetail Pro R$ 9,90 (estética), Ajuda Estética Automotiva: nadie más vende guía de defectos de pintura |
+| `curso pintura automotriz` | MX | ALL | 383 | Mecánica Máster (detallado, USD), CETEA (presencial), **Pintura Automotriz 664382846757300** (COP), Educando a un clic, BC Academy |
+| page_id 664382846757300 | MX | ACTIVE | 36 | **27/36**, más viejo 31-08 (96 d), 8 tandas (31-08, 04-09, 10-09, 17-09, 31-10, 08-11, 19-11, 01-12), títulos «4.7/5.0 ⭐»: curso digital de pintura ganador en MX → MX no es hueco |
+| `pintura automotriz guía` | CO·AR·CL·PE·EC·GT | ALL | 564 | Mundo Info, Aula Digital, Academia vip3 «Curso Virtual» (testers de 0-1 d), Pintura Automotriz |
+| `corso verniciatura auto` | IT | ALL | 83 | Enaip FVG y CNOS-FAP (presencial), talleres; nadie digital |
+| `riparazione verniciatura auto guida` | IT | ALL | 52 | Guidance Gateway (arbitraje, jul-26), talleres; nadie digital |
+| `curso pintura automóvel` | PT | ALL | 27 | NCN, CEPRA, Cenertec (presencial), The Lab Academy (detalhe) |
+| `vopsitorie auto` | RO | ALL | 1625 | talleres y pintura; Elena Popescu «Ce nu îți spune atelierul» 0/4 (1 d, USD, consumidor) |
+| `formation peinture carrosserie` | FR | ALL | 625 | CMA, IFPA, AFORPA (presencial), detailing |
+
+Veredicto corregido: ENTRAR → **Italia** (validado, hueco digital con ALL), test **Rumania**. México descartado como hueco (tiene ganador 27/36); queda como mercado validado de demanda si se entra con un SKU distinto (guía de defectos low-ticket contra curso completo).
