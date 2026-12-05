@@ -1295,6 +1295,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-05 06:40 | EN | C agenda (mañana) | — (operadores EN con re-medición vencida o hasta el 08-12; agenda del hub vacía) | en curso | en curso | en curso |
 | 2026-12-05 06:36 | BR | A huella (mañana) | — (huella, BR) | en curso | en curso | en curso |
 | 2026-12-04 18:40 | EN | B perforar (tarde) | musica/metodo-por-instrumento | 6 subnichos × 5 kw US/GB (60 consultas) + ALL en 9 ceros + 3 sondas de destino (Uke Night por page_id en CA/AU/NZ/IE/ZA/GB, MX e IT con ALL); ~20 páginas contadas (3 subagentes de lectura + re-conteo propio de Uke Night) + 1 búsqueda web | 1 tarjeta (Uke Night → MX), 4 señales | profundo, con 6 hijos superficial; 2 filas de operadores nuevas + 1 actualizada; 1 fila de trampas |
 | 2026-12-04 18:36 | BR | B perforar (tarde) | psicologia/materiais-psicanalise/estudantes-psicologia | 6 subnichos × 5 kw BR (30, sin ceros, ALL no hizo falta) + 9 sondas de destino con ALL (PT ×2, MX, IT ×3, RO, FR, PL, TR ×2); ~45 páginas contadas (3 subagentes de lectura + re-conteo propio de Terapia de Verdade y Psiflow.clin) + 2 búsquedas web | 2 tarjetas (Terapia de Verdade → TR/PL, Psiflow.clin → IT/TR), 6 señales | profundo, con 6 hijos superficial; 2 filas de operadores; 1 fila de trampas |
