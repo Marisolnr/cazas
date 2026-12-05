@@ -26,6 +26,16 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-05 (tarde): nada que pase la vara; se barrió `fe/capillas-imprimibles` por 6 ejes (capillas y altares, rosario, santos para niños, sacramentos y catequesis, año litúrgico, novenas y oraciones), 30 kw × US/GB.
+
+Señales del día EN (tarde, 2026-12-05 · B perforar `fe/capillas-imprimibles`):
+- Theresa Callahan (1335822749617721): 48/50 en US con «Catholic» sobre la página (321 estimados; cohortes del 22-10 al 13-11, ~44 d) y 298 activos en GB. Vende «the Companion», una guía católica de lectura de la Biblia («Every Catholic grandparent needs to read this» ×19, «You are reading the Bible wrong..» ×18). Pasa la vara en número, pero el producto no se ve (sin precio, sin URL, puede ser app, libro o suscripción), es una página con nombre de persona y en noviembre corría ads de la Cruz Roja. Mirarla en la PC.
+- Mariana Williams (tarjeta del 25-11): las capillas tienen 18/26 en GB filtrando por `chapels` (5 fechas, la última hoy). The Faith Craft Library (1406795375860611) ya la clonó en US el 03-12 (0/5).
+- Heart + Host Catholic (859497150591362): calendario de Adviento católico para familias, digital, con 3 días gratis como muestra. Tiene 12 ads del 15 y 19-11, pero relanzó 5, así que la cohorte real es 7/12. Estacional.
+- Ploughman Press (1341244649076829): ≥17/≥50 en US, con un libro de oraciones para niños personalizado con el nombre de cada nieto. Es físico y el objeto es el mecanismo.
+- Lanzamientos sin cohorte, re-medir el 12-12: Hannah Brooks (187 activos, producto invisible), Binestar y Belleza (811240618733828, «40+ Printable 2027 Devotional Planners», COP), Faith Story Corner (20 ads, «Free Today») y Domus Fidei Academy (curso).
+- Cementerio: `catechist resources` en GB (Faith in activities, BRL, «+350 Resources To Teach the Mass», ago-nov).
+
 ### 🎯 «212 Visual Cocktail Maps» (recetario de cócteles en PDF imprimible, una receta visual por página) — Everskill US · GB · operadores (`recetas`, nodo nuevo si se aprueba) · 2026-12-05 · sesión EN
 - **Qué es:** un PDF para imprimir con 212 cócteles, cada uno en una página visual con medidas y pasos («The whole piña colada on one page», «Every ounce, on one page»). Se pega detrás de la barra («taped behind the bar»). El precio no se ve. Es una marca de producto, sin cara: la primera persona del copy es de testimonio («I print every cocktail I learn»).
 - **Por qué es ganador:** **15/48 en US** (re-conteo propio) y **16/45 en GB**. El 28-11 tenía 7/38 y 7/28, así que la cohorte se duplicó en una semana. Tiene 8 fechas (20-11 → 05-12), con tandas casi diarias: el operador está vivo. El hook «I print every cocktail I learn» se repite ×19. Ya suma un ángulo de Navidad («Hosting Christmas? The drinks are covered»). **Ojo:** la longevidad es de solo 15 días, y hoy apareció un clon en español en México.
