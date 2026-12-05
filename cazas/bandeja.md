@@ -1076,6 +1076,23 @@ EN 2026-11-09 (mañana): nada que pase la vara; se barrió workbook pdf, study g
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Banco de Questões <concurso>» (un banco de preguntas por convocatoria: Guarda Municipal, TJSP, PC-TO, SEDUC-MA, PMESP, PRF) — Caverna Concursos BR · `concursos/material-estudo/questoes-simulados/simulados-por-edital` · 2026-12-05 (tarde) · sesión BR
+- **Qué es:** una fábrica de bancos de preguntas para concursos públicos, con un SKU por cada convocatoria abierta: «Banco de Questões GMM», «GMI 2027», «TJSP 2027», «PC-TO», «SEDUC-MA 2027». Desde ayer también vende «Plataforma para PMESP 2027» y «para PRF ADM». Formato probable: acceso web (no PDF). Precio n/d por API. BRL.
+- **Por qué es ganador:** cohorte 7+/activos **≥22/134 en BR**. Es un piso: solo se ven los 50 más nuevos. La cohorte está escalonada en 5 fechas: 11-11 (×9, **24 d**), 23, 24, 25 y 26-11. Sigue cargando concursos a diario (30-11, 01, 02 y 04-12). El SKU GMM tiene 9 ads en la cohorte y 14 visibles. Es página de marca, sin nombre de persona. Es el **segundo operador** del molde de S.S Simulados (tarjeta 02-12, 31/42).
+- **Qué hacer:** modelar la fábrica por convocatoria. Por cada concurso abierto, un cuaderno de preguntas tipo examen con gabarito comentado, en PDF y a precio fijo bajo, con un ad por convocatoria. Destino sugerido **Portugal (test)**: con ALL, `questões concurso` PT da 629 ads, casi todos short-dramas y personas. El único vendedor del formato es PortalConcursos (cuenta BRL), que prueba un «pack 3 volumes Assistente Operacional» desde el 03-12. La ventana está abierta pero ya entró el primero. Rumania no: ya hay academias y clones de «1.000 de grile explicate».
+- **Ads Library:** [BR · Caverna Concursos](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=819418134599287&search_type=page&media_type=all) · [GMI 24 d](https://www.facebook.com/ads/library/?id=2226798984532509) · [TJSP 24 d](https://www.facebook.com/ads/library/?id=29069182939357771) · [GMM 12 d](https://www.facebook.com/ads/library/?id=1457256179181923) · [PC-TO 10 d](https://www.facebook.com/ads/library/?id=1880652549781221)
+- **Landing:** embudo no verificado desde la nube. La API no da URL ni copy, y la búsqueda web no encuentra la marca. En la PC hay que mirar si es un PDF o una plataforma, el precio y si es pago único o suscripción. **Si es suscripción mensual o app, se tira.**
+- Score 1/4 (longevidad 24 d ✗; volumen ≥22 ✗; duplicación máx ×9 en cohorte ✗; hueco PT con ALL ✓, provisorio) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API). Ojo: cada SKU vence con su edital. Lo que se valida es la fábrica, no un banco.
+
+**Señales del día BR (2026-12-05, tarde · B `questoes-simulados`)**
+- Aprovando Concurseiro (482780894912080): 437 est. «07 Simulados Comentados <concurso> (Pós edital 2026) + Bônus». Los 50 visibles son de una tanda del 02-12, así que la cohorte está tapada. Re-medir 2026-12-09.
+- Passe Seguro (1376415848895794): 93 est., «Oficial de Justiça TJ SP R$ 29,90» e INSS (~20 copias de un mismo título). Cohorte tapada; re-medir 2026-12-09.
+- Aprovaconcursobb (1067637653109051): ≥30/241. El SKU SEDUC MA tiene 10 en cohorte. Ya tuvo tarjeta el 01-12.
+- Forte.Simulados (1064704286721926): 7/14 a 33 d, simulados de R$ 7,99 a 27,99 («10 simulados por R$ 27»).
+- Minas Concursos (1037661202753090): «PMSC 580 Questões c/ Gabarito Comentado» por Hotmart. Tiene 1/14: un ad de 156 d y 13 nuevos de hoy.
+- PortalConcursos (1223760330825044, cuenta BRL) ya prueba en PT el «pack 3 volumes» desde el 03-12. Es la primera señal de cierre de la ventana PT para el molde de simulados y apostilas.
+
 ### 🎯 «As 54 etapas da sua obra» (guía visual para el que construye su primera casa) — Engenharia Ilustrada BR · `oficios/manuais-visuais-oficios/construcao-obra` · 2026-12-05 (mañana, huella) · sesión BR
 - **Qué es:** guías visuales en PDF para el dueño que construye su propia casa: la obra en orden («As 54 etapas», «As 50 etapas da sua primeira casa»), qué revisar antes de pagar la medición, infiltraciones, trincas («¿reboco o estructura?»), steel frame y primer loteo. El precio n/d por API (BRL).
 - **Por qué es ganador:** cohorte 7+/activos **18/46 en BR** (re-conteo propio, total completo), escalonada en **8 fechas** (29-10 = 37 d, 10, 13 ×5, 15, 16, 20 ×2, 22 ×2 y 27-11 ×4), y sigue creando a diario (~28 ads entre el 30-11 y el 04-12). Es una página fantasma, sin persona, con un mismo dolor en todos los títulos: «etapa pulada volta mais cara».
