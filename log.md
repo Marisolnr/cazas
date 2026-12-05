@@ -229,3 +229,4 @@
 ## [2026-12-04] caza-auto | EN B musica/metodo-por-instrumento (tarde) → 1 candidatos a bandeja
 ## [2026-12-04] caza-auto | BR B perforar psicologia/materiais-psicanalise/estudantes-psicologia (tarde) → 2 candidatos a bandeja
 ## [2026-12-05] caza-auto | BR A huella — (huella, BR) → 2 candidatos a bandeja
+## [2026-12-05] caza-auto | EN C agenda operadores → 1 candidatos a bandeja
