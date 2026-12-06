@@ -233,3 +233,4 @@
 
 ## [2026-12-05] caza-auto | EN B fe/capillas-imprimibles (tarde) → 0 candidatos a bandeja
 ## [2026-12-05] caza-auto | BR B questoes-simulados (tarde) → 1 candidatos a bandeja
+## [2026-12-06] caza-auto | BR lint de la cola → 0 candidatos a bandeja

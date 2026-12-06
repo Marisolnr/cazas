@@ -1076,6 +1076,8 @@ EN 2026-11-09 (mañana): nada que pase la vara; se barrió workbook pdf, study g
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-06: domingo de lint de la cola, sin caza ni tarjetas. Hay 72 tarjetas BR pendientes de revisión. Se re-fecharon 25 re-mediciones BR vencidas: 9 con la última medición de los C, 16 sin medir (Estante, Guia dos Desorganizados y Campo Vibracional van por su 4.º C sin page_id) → C del martes 08-12. Ya no quedan nodos `virgen` BR. Detalle en `RAW/cazas-auto/2026-12-06-br-lint-cola.md`.
+
 ### 🎯 «Banco de Questões <concurso>» (un banco de preguntas por convocatoria: Guarda Municipal, TJSP, PC-TO, SEDUC-MA, PMESP, PRF) — Caverna Concursos BR · `concursos/material-estudo/questoes-simulados/simulados-por-edital` · 2026-12-05 (tarde) · sesión BR
 - **Qué es:** una fábrica de bancos de preguntas para concursos públicos, con un SKU por cada convocatoria abierta: «Banco de Questões GMM», «GMI 2027», «TJSP 2027», «PC-TO», «SEDUC-MA 2027». Desde ayer también vende «Plataforma para PMESP 2027» y «para PRF ADM». Formato probable: acceso web (no PDF). Precio n/d por API. BRL.
 - **Por qué es ganador:** cohorte 7+/activos **≥22/134 en BR**. Es un piso: solo se ven los 50 más nuevos. La cohorte está escalonada en 5 fechas: 11-11 (×9, **24 d**), 23, 24, 25 y 26-11. Sigue cargando concursos a diario (30-11, 01, 02 y 04-12). El SKU GMM tiene 9 ads en la cohorte y 14 visibles. Es página de marca, sin nombre de persona. Es el **segundo operador** del molde de S.S Simulados (tarjeta 02-12, 31/42).
