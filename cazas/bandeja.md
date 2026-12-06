@@ -1078,6 +1078,8 @@ EN 2026-11-09 (mañana): nada que pase la vara; se barrió workbook pdf, study g
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-06 (tarde): domingo de lint, sin tarjetas. Se ubicaron por nombre 2 de las 3 páginas sin page_id para el C del martes: Guia dos Desorganizados (0/10, relanzada 01-06/12) y Estante Psicanalitica (18/27, pero mezcla conferencia + curso + libros: hay que leer el producto); Campo Vibracional sin match.
+
 BR 2026-12-06: domingo de lint de la cola, sin caza ni tarjetas. Hay 72 tarjetas BR pendientes de revisión. Se re-fecharon 25 re-mediciones BR vencidas: 9 con la última medición de los C, 16 sin medir (Estante, Guia dos Desorganizados y Campo Vibracional van por su 4.º C sin page_id) → C del martes 08-12. Ya no quedan nodos `virgen` BR. Detalle en `RAW/cazas-auto/2026-12-06-br-lint-cola.md`.
 
 ### 🎯 «Banco de Questões <concurso>» (un banco de preguntas por convocatoria: Guarda Municipal, TJSP, PC-TO, SEDUC-MA, PMESP, PRF) — Caverna Concursos BR · `concursos/material-estudo/questoes-simulados/simulados-por-edital` · 2026-12-05 (tarde) · sesión BR
