@@ -26,6 +26,8 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-06 (tarde): domingo de lint, nada que pase la vara; no se cazó. Se buscaron por nombre 7 páginas sin page_id: Go CDL Pro ubicada (13/≥50 US, 7 fechas, viva; dudas: ¿flashcards físicas? y embudo) → C del 09-12; PassPath, Knitter's Treasure Chest, Business Toolkit, Ash & Parchment, Divine & Modest y Amen & Ash sin match.
+
 EN 2026-12-06: domingo de lint de la cola, nada que pase la vara; no se cazó. Se re-sellaron 41 re-mediciones vencidas y se fecharon 37 operadores sin fecha; 8 páginas sin page_id (Med Notes Guide, PassPath, All Knittings, Knitter's Treasure Chest, Grid Down Plan, READY GB, ola de péndulo) van 4 C sin medirse y pasan a mensual: si tenés sus page_id, vuelven a quincenal.
 
 EN 2026-12-05 (tarde): nada que pase la vara; se barrió `fe/capillas-imprimibles` por 6 ejes (capillas y altares, rosario, santos para niños, sacramentos y catequesis, año litúrgico, novenas y oraciones), 30 kw × US/GB.
