@@ -26,6 +26,8 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-06: domingo de lint de la cola, nada que pase la vara; no se cazó. Se re-sellaron 41 re-mediciones vencidas y se fecharon 37 operadores sin fecha; 8 páginas sin page_id (Med Notes Guide, PassPath, All Knittings, Knitter's Treasure Chest, Grid Down Plan, READY GB, ola de péndulo) van 4 C sin medirse y pasan a mensual: si tenés sus page_id, vuelven a quincenal.
+
 EN 2026-12-05 (tarde): nada que pase la vara; se barrió `fe/capillas-imprimibles` por 6 ejes (capillas y altares, rosario, santos para niños, sacramentos y catequesis, año litúrgico, novenas y oraciones), 30 kw × US/GB.
 
 Señales del día EN (tarde, 2026-12-05 · B perforar `fe/capillas-imprimibles`):
