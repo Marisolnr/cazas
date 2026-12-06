@@ -1317,6 +1317,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-06 06:38 | EN | lint de la cola (domingo) | — (lint EN) | en curso | en curso | en curso |
 | 2026-12-06 06:36 | BR | lint de la cola (mañana) | — (lint BR) | ninguna (lint: cruce de la cola con los informes C 01-12 y 04-12) | 0 tarjetas; 25 re-mediciones vencidas: 9 re-selladas con la última medición, 16 sin medir → C BR del 08-12 | sin cambios de estado; 0 `virgen` BR, siguen los superficial de psicologia (11-11) |
 | 2026-12-05 18:40 | EN | B perforar (tarde) | fe/capillas-imprimibles | 6 subnichos × 5 kw US/GB (60 consultas) + ALL en 1 cero; ~20 páginas contadas (3 subagentes de lectura + re-conteo propio de Theresa Callahan y Hannah Brooks) + 1 búsqueda web | 0 tarjetas, 6 señales (Theresa Callahan 48/50 US pasa en número con el producto invisible) | profundo, con 6 hijos superficial; 1 fila de operadores; 1 fila de trampas |
 | 2026-12-05 18:36 | BR | B perforar (tarde) | concursos/material-estudo/questoes-simulados | 6 subnichos × 5 kw BR (30, sin ceros, ALL no hizo falta) + 2 sondas sobre página + 2 sondas de destino con ALL (PT, RO); ~30 páginas contadas (3 subagentes de lectura + re-conteo propio de Caverna Concursos y Aprovando Concurseiro) + 1 búsqueda web | 1 tarjeta (Caverna Concursos → PT test), 6 señales | profundo, con 6 hijos superficial; 2 filas de operadores; 1 fila de trampas |
