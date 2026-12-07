@@ -237,3 +237,4 @@
 ## [2026-12-06] caza-auto | EN lint de la cola → 0 candidatos a bandeja
 ## [2026-12-06] caza-auto | BR lint de la cola (tarde) → 0 candidatos a bandeja
 ## [2026-12-06] caza-auto | EN lint de la cola (tarde) → 0 candidatos a bandeja
+## [2026-12-07] caza-auto | BR B psicologia/materiais-psicanalise/psicanalise → 2 candidatos a bandeja
