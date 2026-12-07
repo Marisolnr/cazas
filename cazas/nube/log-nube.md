@@ -52,3 +52,4 @@
 - 2026-12-04 18:40 EN (tarde): HEAD detached al arrancar (el `git pull` del cierre empujaba la rama `main` vieja y daba non-fast-forward); resuelto con `git checkout -B main HEAD`. La API sigue devolviendo solo títulos (sin cuerpo ni URL): embudo de Uke Night no verificable.
 - 2026-12-04 18:36 BR (tarde): conflicto de rebase en `cazas/cola.md` (trampas y bitácora) y `log.md` con la corrida EN de la tarde; resuelto conservando las dos versiones y borrando solo las dos líneas «en curso» ya completadas. La API sigue sin URL ni copy: embudos no verificables.
 - 2026-12-05 18:36 BR: conflicto de rebase en cola.md (trampas y bitácora) y log.md con la corrida EN de la tarde; resuelto conservando las dos versiones.
+- 2026-12-07 18:36 BR (tarde): la API no devolvió URL de destino ni copy (solo títulos): ningún embudo verificable por WebFetch.
