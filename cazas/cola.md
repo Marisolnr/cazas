@@ -1333,6 +1333,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-07 18:40 | EN | B perforar (tarde) | educacion/preescolar-curriculo-anual | en curso | en curso | en curso |
 | 2026-12-07 18:36 | BR | B perforar (tarde) | psicologia/materiais-psicanalise/ferramentas-clinicas-tcc | en curso | en curso | en curso |
 | 2026-12-07 06:38 | EN | A huella (mañana) | — (huella, US GB) | 15 huellas × US/GB (30, distintas de las del 09, 12, 16, 19, 23, 26 y 30-11 y 03-12) + 6 sondas de destino con ALL (IT, MX, MX/CO/AR, FR/PT/RO/DE/NL, FR, RO/PL/CZ/HU/GR); ~30 páginas contadas con `page_ids` + país (3 subagentes de lectura + re-conteo propio de Your Therapy Ally US/GB y Cursos digitales IT) + 1 búsqueda web | 1 tarjeta (Your Therapy Ally, kit EMDR → RO/HU), 7 señales (`RAW/cazas-auto/2026-12-07-en-huella-anglo.md`) | 1 nodo nuevo superficial (`salud-mental/kits-terapeutas-en/emdr`); 2 filas de operadores; 1 fila de trampas |
 | 2026-12-07 06:36 | BR | B perforar (mañana) | psicologia/materiais-psicanalise/psicanalise | 6 subnichos × 5 kw BR (30; ALL en 1 cero) + 7 sondas de destino con ALL (MX, IT ×2, PT, FR, RO, PL); ~25 páginas contadas (3 subagentes de lectura + re-conteo propio de Abordagens con 2 sondas sobre página, PsiOS y Nexo B) | 2 tarjetas (Abordagens Da Psicologia → RO/PL, PsiOS → PL test), 6 señales | profundo, con 6 hijos superficial; 2 filas de operadores; 1 fila de trampas |
