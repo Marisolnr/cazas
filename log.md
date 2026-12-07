@@ -240,3 +240,4 @@
 ## [2026-12-07] caza-auto | BR B psicologia/materiais-psicanalise/psicanalise → 2 candidatos a bandeja
 ## [2026-12-07] caza-auto | EN A huella (US GB) → 1 candidatos a bandeja
 ## [2026-12-07] caza-auto | BR B psicologia/materiais-psicanalise/ferramentas-clinicas-tcc (tarde) → 1 candidatos a bandeja
+## [2026-12-07] caza-auto | EN B educacion/preescolar-curriculo-anual (tarde) → 1 candidatos a bandeja
