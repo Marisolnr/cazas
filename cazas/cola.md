@@ -1320,6 +1320,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-07 06:38 | EN | A huella (mañana) | — (huella, US GB) | en curso | en curso | en curso |
 | 2026-12-07 06:36 | BR | B perforar (mañana) | psicologia/materiais-psicanalise/psicanalise | en curso | en curso | en curso |
 | 2026-12-06 18:37 | EN | lint de la cola (domingo, tarde) | — (ubicar page_id de páginas EN sin page_id) | 6 búsquedas por nombre US/GB ALL (`PassPath NCLEX`, `Knitter's Treasure Chest`, `Business Toolkit manager`, `Ash & Parchment`, `Go CDL Pro`, `Church Media Templates`) + 1 conteo `page_ids` × US | 0 tarjetas (domingo); Go CDL Pro ubicada: 13/≥50 US, 7 fechas → C del 09-12; Med Spa Documents Kit (1318045718067882) y Eureka.labs (1093038623903745) ya tenían page_id en Operadores: el C del 09-12 los mide por `page_ids`; PassPath, Knitter's Treasure Chest, Business Toolkit, Ash & Parchment, Divine & Modest, Amen & Ash sin match (`RAW/cazas-auto/2026-12-06-en-lint-cola-tarde.md`) | sin cambios de estado; 1 fila de operadores nueva |
 | 2026-12-06 18:36 | BR | lint de la cola (domingo, tarde) | — (ubicar page_id de las 3 páginas BR sin page_id) | 3 búsquedas por nombre con ALL + 2 conteos `page_ids` × BR | 0 tarjetas; Guia dos Desorganizados ubicada (1468944306295036, 0/10, ola nueva 01-06/12); Estante Psicanalitica ubicada (157429975010367, 18/27, pero conferencia + curso + libros: el C lee el producto); Campo Vibracional sin match → C BR del 08-12 | sin cambios de estado |
