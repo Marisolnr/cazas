@@ -1130,6 +1130,16 @@ EN 2026-11-09 (mañana): nada que pase la vara; se barrió workbook pdf, study g
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-08 (tarde · B `documentos-psicologo`): nada que pase la vara; se barrió prontuário/evolução, laudos/relatórios/declarações, contratos/termos/LGPD, anamnese/triagem, gestão financeira del consultorio y artes para psicólogos (30 kw).
+
+**Señales del día BR (2026-12-08, tarde · B `documentos-psicologo`)**
+- Psiflow.clin (tarjeta del 04-12, sin decidir) sigue en 13/27, 40 d, 6 fechas. Abrió variantes «adolescente, adulto, casal e neurodivergente» y «Termo online CFP 09/2024» (hoy); lo neurodivergente roza un nicho excluido.
+- Valesca Romão (376309695576775) está en 14/15, 159 d, «Prontuários Editáveis e Éticos»: pasa el número, pero es nombre de persona.
+- liviaoliveira.psicologa (110316010589617) está en 31/31: mini-modelos (política de faltas, mensajes) que llevan a un curso de 12× R$71,67. Persona + curso.
+- Lanzamientos de kits de documentos esta semana, sin cohorte: PsiPronto «+143 documentos» 0/2, Consultório em dia «118 modelos» 0/1, Perfil Profissional 0/10 (producto invisible). Re-medir 2026-12-15.
+- Fábricas multi-SKU abren «documentos para psicólogos»: Central Didática (×10 del 03-12, USD), ElloCursos «+120» 8/8 de una tanda (178 d), Vanguarda Docs 3 en cohorte (también corretores). Re-medir 2026-12-15.
+- Contratos/LGPD y gestión del consultorio: dominado por SaaS, abogados y mentorías; artes para psicólogos = fábricas Canva multi-nicho con 1 ad psi en cohorte.
+
 ### 🎯 «1.000 Questões Comentadas + Bônus por R$ 10» para técnico de enfermagem — Maria (+ FlashCards da Enfermeira) BR · `saude/cartoes-consulta-enfermagem/tecnico-enfermagem` · 2026-12-08 · sesión BR
 - **Qué es:** un banco de 1.000 preguntas comentadas para el concurso/prueba de técnico de enfermagem, más bonos, a **R$ 10** (precio del título; formato probable PDF). Hay además un ad «Converse conosco» que lleva a WhatsApp.
 - **Por qué es ganador:** **27/28 en BR**, los 27 con el mismo título, el más viejo a **50 d** (19-10) y ~11 fechas de creación hasta el 03-12: el operador está vivo y sube (8/27 el 20-11). Página de marca («Maria»), sin cara visible por API. Un segundo operador vende el mismo dolor: FlashCards da Enfermeira, **10/14**, 32 d, «Treine para a EBSERH no estilo da FGV».

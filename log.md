@@ -243,3 +243,4 @@
 ## [2026-12-07] caza-auto | EN B educacion/preescolar-curriculo-anual (tarde) → 1 candidatos a bandeja
 ## [2026-12-08] caza-auto | EN B ciberseguridad/plantillas-nist/iso-27001 → 1 candidatos a bandeja
 ## [2026-12-08] caza-auto | BR C operadores BR (+16 filas del árbol del lint 06-12) → 2 candidatos a bandeja
+## [2026-12-08] caza-auto | BR B psicologia/materiais-psicanalise/documentos-psicologo (tarde) → 0 candidatos a bandeja
