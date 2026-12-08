@@ -26,6 +26,15 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-08 (tarde): nada que pase la vara; se barrió `ciberseguridad/plantillas-nist/hipaa` en 6 subnichos: papeles de terapeutas, kit HIPAA, capacitación HIPAA, facturación y codificación, agencias de home care y consultorio dental/quiro (30 kw × US/GB + ALL en 4 ceros).
+
+Señales del día EN (tarde, 2026-12-08 · B `ciberseguridad/plantillas-nist/hipaa`):
+- HIPAA no da infoproducto en el anglo: todo es SaaS (Vanta, Oneleet, Klaay), consultoras, staffing y escuelas con tutor. En GB la norma no aplica. Pasa lo mismo que con ISO 27001 a la mañana.
+- Kit de formularios para consultorio dental, en lanzamiento en dos páginas casi gemelas: Chairside Docs (1493465540513646) 0/12 en US, con «All your practice paperwork, done» ×9, y Método Agenda Llena (1301011849758685) 0/8 en US y 0/7 en GB, creado hoy. Re-medir el 18-12; si alguna suma una tanda que sobreviva, va a tarjeta.
+- Wren Guide (1328981490304406): «Home Care Agency Start Up Binder» al 70% OFF, 0/28 en US y 0/16 en GB (02-07/12). Ya lo corre en español y portugués (81 con ALL) y apaga rápido. Re-medir el 18-12.
+- The Clinical Documentation Kit (1500449439816931): «294 templates for therapists», 7/19 en US y 7/17 en GB, 3 fechas. No llega a 10; dice tener edición en español. Re-medir el 18-12.
+- Efficient Therapist (158587480678058): ≥32 en cohorte en US y GB, pero vende certificaciones online (red Alma Oasis, ya vista el 19-11): es curso, no PDF. No va.
+
 ### 🎯 Packs de cumplimiento para cuidadoras infantiles del Reino Unido (Ofsted/EYFS: Inspection Pack, Safe Sleep, Safeguarding) — Childminder Resource Hut GB · `ciberseguridad/plantillas-nist/iso-27001` → `educacion/cumplimiento-childminders-uk` (nodo nuevo) · 2026-12-08 · sesión EN
 - **Qué es:** una tienda de descargables para childminders y guarderías: «NEW 2026 Early Years Inspection Pack», «Safe Sleep – Ultimate Compliance Pack 2026», «Safeguarding Decoded A-Z», registro de Safeguarding, banco de frases de desarrollo, trackers EYFS y un plan «Inspection Ready». Dicen «Instant Download | Create Your Own Folder». Cobra en GBP; el precio no está en los títulos. Mezcla con algunos físicos (llaveros, abanicos, copias impresas). No hay marca personal.
 - **Por qué es ganador:** **25/26 en GB** (conteo exacto). Tiene 17 fechas de creación, desde el 01-07-2025 (**525 días**) hasta el 01-12; de esas, 5 tandas son de nov (19 y 21-11). Unos 14 de la cohorte son descargables. Es un solo operador, sin competencia visible en el anglo, y su dolor tiene fecha: la inspección de Ofsted y el EYFS 2025-2026.
