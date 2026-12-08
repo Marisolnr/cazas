@@ -1350,6 +1350,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-08 06:40 | EN | B perforar (mañana) | ciberseguridad/plantillas-nist/iso-27001 | en curso | en curso | en curso |
 | 2026-12-08 06:36 | BR | C operadores (mañana) | — (operadores BR + 16 filas del árbol pendientes del lint 06-12) | en curso | en curso | en curso |
 | 2026-12-07 18:40 | EN | B perforar (tarde) | educacion/preescolar-curriculo-anual | 6 subnichos × 5 kw US/GB (60 consultas) + ALL en 2 ceros + 7 sondas de destino con ALL (IT, RO ×2, PT, GR, page_ids en 14 y 9 destinos); ~20 páginas contadas (3 subagentes de lectura + re-conteo propio de Rachel Morgan y Portal da Pedagogia) | 1 tarjeta (Rachel Morgan + Portal da Pedagogia → RO), 5 señales | profundo, con 6 hijos superficial; 2 filas de operadores; 1 fila de trampas |
 | 2026-12-07 18:36 | BR | B perforar (tarde) | psicologia/materiais-psicanalise/ferramentas-clinicas-tcc | 6 subnichos × 5 kw BR (30; ALL en 2 ceros) + 1 de arranque + 8 sondas de destino con ALL (IT, PT, RO, FR, PL, MX, anglo, GR); 11 páginas contadas con `page_ids` + 2 sondas sobre página (5 subagentes de lectura + conteo propio) | 1 tarjeta (metáforas terapéuticas: Beatriz Reyes + Suzana Machado → RO/GR), 6 señales | profundo, con 6 hijos superficial; 1 fila de operadores; 1 fila de trampas |
