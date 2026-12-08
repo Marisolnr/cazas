@@ -53,3 +53,4 @@
 - 2026-12-04 18:36 BR (tarde): conflicto de rebase en `cazas/cola.md` (trampas y bitácora) y `log.md` con la corrida EN de la tarde; resuelto conservando las dos versiones y borrando solo las dos líneas «en curso» ya completadas. La API sigue sin URL ni copy: embudos no verificables.
 - 2026-12-05 18:36 BR: conflicto de rebase en cola.md (trampas y bitácora) y log.md con la corrida EN de la tarde; resuelto conservando las dos versiones.
 - 2026-12-07 18:36 BR (tarde): la API no devolvió URL de destino ni copy (solo títulos): ningún embudo verificable por WebFetch.
+- 2026-12-08 06:36 BR (mañana, C): la API devolvió solo títulos (sin URL ni copy) y el WebFetch de `ad_snapshot_url` de dos subagentes quedó sin permiso (timeout): ningún embudo verificado.
