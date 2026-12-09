@@ -26,6 +26,25 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Biblioteca imprimible de yoga para niños y clases de educación física listas («The Kids Yoga Studio» + «The Ready-to-Teach PE Studio») — Everything I Want you To Know US/GB · `manualidades/papercraft-librerias-en` · 2026-12-09 · sesión EN
+- **Qué es:** dos «Studios» imprimibles para docentes y familias que educan en casa: sesiones de yoga para niños armadas y clases de educación física listas para dar. Marca sin cara, con una línea hermana de papercraft (Moving Paper, 3D Origami). Precio no visible por API.
+- **Por qué es ganador:** **36/36 en US y 35/35 en GB** (re-conteo propio; el 03-12 estaba en 24/53). Tiene 7 fechas, del 07-11 al 02-12. Kids Yoga Studio suma 12 en cohorte y PE Studio 10. El ad más viejo de Kids Yoga tiene 24 d (longevidad por API, snapshot no verificado desde la nube). La red Lovely Life (12/32) corre los mismos SKUs, y el operador ya los tradujo a húngaro (07-12) y a griego (15-11).
+- **Qué hacer:** modelarlo en español como «Estudio de Yoga Infantil + Educación Física lista para dar», con sesiones por edad y tarjetas de posturas imprimibles. Ángulo: «la clase de hoy ya está armada». Destino sugerido: **México**: con ALL, `yoga infantil` MX trae centros locales y un curso para maestras, ningún kit imprimible. **No llevar a RO/PT/IT/HU/GR**: esta semana entraron ProfessionalHub («84 sesiones de yoga para niños, 7 volúmenes + 5 bonos» en RO/PT/GR), Piccolo Loto y Kit Digital en IT, y Petit Lotus y Lovely Life en HU.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1287817197757196&search_type=page&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1287817197757196&search_type=page&media_type=all)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (precio y si es PDF o acceso a plataforma). Snapshots: 1185180203936124 · 1162948942972934 · 1134436609497448 (Kids Yoga) · 4657504401237910 (PE).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+Señales del día EN (mañana, 2026-12-09 · C operadores):
+- In pictures books (1354208894450767): 35 en cohorte en US (contados con `exam`) de guías «[examen de oficio] Illustrated + 2 bonus books». Los títulos: Fire Plans Examiner 11, Elevator Inspector 9, Extrication 4 y Turf 4; 6 son de CWI/soldadura (nicho excluido). Como el temario está atado a certificaciones de EE.UU., no va de tarjeta. Ya localiza: el 08-12 lanzó FR («La carpe en images»), Shotgun Certificate y Security Officer. Re-medir el 16-12.
+- Labdigital (ya tarjeta 03-12): VAN BUILD sigue con 41/≥50 en US y **abrió PT/ES** con los mismos ads en inglés (20 en cohorte, Glamping 9). Además sumó 4 SKUs del 04 al 07-12: Psychology Mastery Atlas, Anesthesia Study System, Physio QuickMaps y Tarot Map. La ventana de PT se cierra.
+- Upstream HR Strategies (toolkit de $27 para managers nuevos): 17/17 en US y 17/17 en GB, pero no crea un ad desde el 01-11, así que es posible zombi y no pasa a tarjeta.
+- Amanecer Solutions Global: la armónica está 15/15 en US, pero es una sola tanda (27-11). En GB tiene 30 en cohorte con un catálogo nuevo de recetas-regalo («Jarred Gifts», licores, sal gourmet) «Lifetime Access». Re-medir el 16-12.
+- Excelbychris: 50/≥50 en US con «300 Excel Templates 95% OFF», sin tandas desde el 24-11. La página se llama «Chris»: falta verificar la cara en la PC.
+- Re-maduran tarjetas ya entregadas: Methodyco 26/≥50, Church Policy 18/22 en US (GB sigue apagado), Planning Playtime 41/41 y Zentra Digital 29/39 en GB, que suma el SKU «400 Visual Psychopathology Study Sheets».
+- Apagadas o recambio total: Lauren Phillips (apagó todo; tenía 33/≥50 el 02-12), Excel Mastery, Van Build Made Visual (0/4), Visual Skin Library (0/30), Browpmupro (0/16) y Notorio Media, que rota a diario. Visual Guide Lab, Illustrated Manuals, Gridfall Survival y Mary's Little Chapels ya no tienen historial.
+- Acordes en Claro (whale hispano) abrió inglés: bajo fretless, producción musical y «Your first song». Tiene ≥29 en cohorte en US y 10 en GB.
+
 EN 2026-12-08 (tarde): nada que pase la vara; se barrió `ciberseguridad/plantillas-nist/hipaa` en 6 subnichos: papeles de terapeutas, kit HIPAA, capacitación HIPAA, facturación y codificación, agencias de home care y consultorio dental/quiro (30 kw × US/GB + ALL en 4 ceros).
 
 Señales del día EN (tarde, 2026-12-08 · B `ciberseguridad/plantillas-nist/hipaa`):

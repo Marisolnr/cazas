@@ -247,3 +247,5 @@
 ## [2026-12-08] caza-auto | EN B (tarde) ciberseguridad/plantillas-nist/hipaa → 0 candidatos a bandeja
 
 ## [2026-12-09] caza-auto | BR A huella → 2 candidatos a bandeja
+
+## [2026-12-09] caza-auto | EN C operadores → 1 candidatos a bandeja
