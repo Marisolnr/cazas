@@ -1392,6 +1392,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-09 18:40 | EN | B perforar (tarde) | pareja/reconquista-matrimonio/workbooks-conexion | en curso | | |
 | 2026-12-09 18:36 | BR | B perforar (tarde) | psicologia/materiais-psicanalise/psicoterapia-infantil | en curso | | |
 | 2026-12-09 06:40 | EN | C operadores (mañana) | — (operadores EN con re-medición ≤ 11-12) | 58 page_ids × US/GB (+CA, PT+ES) con ALL en los ceros + ~12 sondas `search_terms` sobre página + 9 sondas de destino con ALL (IT, MX ×2, RO, FR, PT, HU, GR, page_id en 9 países); 4 subagentes de lectura + re-conteo propio de Everything I Want you To Know, In pictures books y Go CDL Pro | 1 tarjeta (Everything I Want you To Know → MX), 8 señales | sin cambios de estado; 41 filas de operadores re-selladas (→ 15/16/18/23-12; 3 a mensual 2027-01-06); 1 operador nuevo (ProfessionalHub); 1 fila de trampas |
 | 2026-12-09 06:36 | BR | A huella (mañana) | — (huella, BR) | 18 huellas BR (distintas de las del 09, 11, 14, 18, 21, 25 y 28-11 y 02 y 05-12) + 6 sondas de destino con ALL (MX ×2, IT ×2, PT, RO); ~28 páginas contadas con `page_ids` + BR (4 subagentes de lectura + re-conteo propio de Receitas Ilimitadas y Pets.apaixonados) | 2 tarjetas (Receitas Ilimitadas → RO/IT, Pets.apaixonados → IT test), 6 señales | 2 nodos nuevos BR (superficial); 4 operadores a seguir; 1 fila de trampas |
