@@ -1158,6 +1158,23 @@ EN 2026-11-09 (mañana): nada que pase la vara; se barrió workbook pdf, study g
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «101 Leis de Murphy para Crianças» (habilidades para la vida, 3-13 años, para leer o imprimir) — Editora Expert BR · `familia/leis-de-murphy-criancas` · 2026-12-09 (tarde) · sesión BR
+- **Qué es:** un material digital con bonus para padres: enseña habilidades prácticas con «leyes» cortas tipo Murphy, por edades (3-13 y 9-13). El copy dice «digital» e «imprimir» en los 24 ads y «frete» en ninguno. El precio no se ve.
+- **Por qué es ganador:** **24/24 en BR** (23 si se cuenta desde que el ad empezó a entregar), 8 fechas entre el 24-09 y el 02-12, el más viejo **76 d**. El título «101 Leis de Murphy» va ×10. Página sin nombre de persona. Ojo: solo 1 ad nuevo desde el 11-11.
+- **Qué hacer:** modelar la idea con **leyes y textos propios** (hay libros con este concepto: no copiar) en un pack «5 en 1» para imprimir, a 10-15 €. Ángulo: «lo que la escuela no le enseña». Destino sugerido **Croacia**: con ALL solo asoma 1 tester (Nexora, 3 ads del 01-12). Plan B **Eslovaquia** (1 ad claro, de octubre). **La ventana se cierra**: ya hay clones en IT, RO, PL, HU, GR, PT, MX, FR, CZ, BG, NL e IL.
+- **Ads Library:** [BR · Editora Expert](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1255436794315346&search_type=page&media_type=all) · [76 d](https://www.facebook.com/ads/library/?id=2341463309962823) · [«101 Leis» más duplicado](https://www.facebook.com/ads/library/?id=1893044111685204)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (precio, checkout o WhatsApp —la palabra sale en 8 ads— y si el contenido es propio).
+- Score 3/4 (longevidad 76 d ✓; volumen 24 ✗; duplicación ×10 ✓; hueco HR ✓ provisorio) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día BR (2026-12-09, tarde · B `psicoterapia-infantil`)**
+- Fichas para terapia infantil, nadie llega con un solo producto: Ana Paula Fernandes (1343040035549014) 10/16 sumando 3 packs («+300 Fichas de TCC Infantil» ×5), EduRecorta (1173831812488273) 9/9 en sus kits clínicos a R$ 39,90, Biblioteca Clínica PSI 5/9. Re-medir 2026-12-16.
+- «Kit terapia para adolescentes» nace esta semana en 3 páginas (Kit Terapia com Adolescentes 0/9, Ana Maria OK 0/5, Prof.luiza 0/2). Re-medir 2026-12-16.
+- Psicologa Ana Carolina (1331049440098175) 11/11, 59 d, pero sin ads nuevos en 33 d y producto invisible: posible zombi.
+- Samara Lins (1229917830214020) 10/12, pero solo 4 llevan 7+ días entregando y «últimas unidades» suena a físico. Re-medir 2026-12-16.
+- Roberta Perez (153517974517313) ≥50 vistos en cohorte con «Se você tem filhos, leia isto»: el copy habla de «livro» y no de PDF, posible libro físico. Ver en la PC.
+- Nova Era (ya tarjeta del 11-11) sigue viva: 18/22, 66 d.
+
 ### 🎯 Recetarios PDF «para vender» desde R$ 3,99 (conservas, geleias, massas, linguiça, comida árabe, gelatos) — Receitas Ilimitadas BR · `receitas/receitas-para-vender` · 2026-12-09 · sesión BR
 - **Qué es:** una fábrica de recetarios temáticos en PDF con ángulo de ingreso extra («170 receitas de conservas», «Renda extra com massas caseiras», «Seu restaurante árabe começa na sua cozinha», «175 receitas de gelatos sem sorveteira»). Precio de entrada **R$ 3,99** según el título (piso; seguramente hay order bumps o upsells).
 - **Por qué es ganador:** **28/49 en BR** y 9 fechas de creación entre el 15-10 y el 08-12: el operador lanza un SKU nuevo por semana. El ad más viejo lleva **54 d** (comida árabe ×5) y conservas lleva ×6 a ~50 d, con 4 ads nuevos el 07-12 (lo vuelve a escalar). Página sin persona.

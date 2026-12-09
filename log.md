@@ -249,3 +249,5 @@
 ## [2026-12-09] caza-auto | BR A huella → 2 candidatos a bandeja
 
 ## [2026-12-09] caza-auto | EN C operadores → 1 candidatos a bandeja
+
+## [2026-12-09] caza-auto | BR B psicologia/materiais-psicanalise/psicoterapia-infantil (tarde) → 1 candidatos a bandeja

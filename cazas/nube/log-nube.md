@@ -55,3 +55,4 @@
 - 2026-12-07 18:36 BR (tarde): la API no devolvió URL de destino ni copy (solo títulos): ningún embudo verificable por WebFetch.
 - 2026-12-08 06:36 BR (mañana, C): la API devolvió solo títulos (sin URL ni copy) y el WebFetch de `ad_snapshot_url` de dos subagentes quedó sin permiso (timeout): ningún embudo verificado.
 - 2026-12-08 18:36 BR (tarde): la API devolvió solo títulos (sin URL ni copy): ningún embudo verificable por WebFetch.
+- 2026-12-09 18:36 BR (tarde): la API devolvió solo títulos (sin URL ni copy): ningún embudo verificable por WebFetch.
