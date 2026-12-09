@@ -1383,6 +1383,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-09 06:40 | EN | C operadores (mañana) | — (operadores EN con re-medición ≤ 11-12) | en curso | en curso | en curso |
 | 2026-12-09 06:36 | BR | A huella (mañana) | — (huella, BR) | en curso | en curso | en curso |
 | 2026-12-08 18:40 | EN | B perforar (tarde) | ciberseguridad/plantillas-nist/hipaa | 6 subnichos × 5 kw US/GB (60 consultas) + 1 sonda + ALL en 4 ceros; ~20 páginas contadas (3 subagentes de lectura) | 0 tarjetas, 5 señales | profundo, con 6 hijos superficial; 3 filas de operadores; 1 fila de trampas |
 | 2026-12-08 18:36 | BR | B perforar (tarde) | psicologia/materiais-psicanalise/documentos-psicologo | 6 subnichos × 5 kw BR (30, sin ceros, ALL no hizo falta) + 1 de arranque; ~25 páginas contadas con `page_ids` + BR (3 subagentes de lectura) | 0 tarjetas, 6 señales (Psiflow 13/27 ya tarjeta del 04-12; Valesca Romão 14/15 y liviaoliveira 31/31 personas) | profundo, con 6 hijos superficial; 1 trampa nueva |
