@@ -1139,6 +1139,32 @@ EN 2026-11-09 (mañana): nada que pase la vara; se barrió workbook pdf, study g
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Recetarios PDF «para vender» desde R$ 3,99 (conservas, geleias, massas, linguiça, comida árabe, gelatos) — Receitas Ilimitadas BR · `receitas/receitas-para-vender` · 2026-12-09 · sesión BR
+- **Qué es:** una fábrica de recetarios temáticos en PDF con ángulo de ingreso extra («170 receitas de conservas», «Renda extra com massas caseiras», «Seu restaurante árabe começa na sua cozinha», «175 receitas de gelatos sem sorveteira»). Precio de entrada **R$ 3,99** según el título (piso; seguramente hay order bumps o upsells).
+- **Por qué es ganador:** **28/49 en BR** y 9 fechas de creación entre el 15-10 y el 08-12: el operador lanza un SKU nuevo por semana. El ad más viejo lleva **54 d** (comida árabe ×5) y conservas lleva ×6 a ~50 d, con 4 ads nuevos el 07-12 (lo vuelve a escalar). Página sin persona.
+- **Qué hacer:** copiar el modelo de catálogo: un recetario por tema, «para vender desde casa», a precio de impulso con bumps. Arrancar por conservas y geleias sin azúcar. Destino sugerido **Rumania** (validado): con ALL, `rețete conserve` trae 199 ads y solo 1-2 vendedores digitales débiles («Conserve care se vând», 5 ads, 69 lei); hay una cultura de conservas caseras muy fuerte. Plan B **Italia**: `ricette conserve` trae 863 ads, casi todo marcas físicas y 2-3 PDF débiles. Ángulo: «la despensa que se vende sola».
+- **Ads Library:** [BR · Receitas Ilimitadas](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=100496145786623&search_type=page&media_type=all) · [54 d](https://www.facebook.com/ads/library/?id=2942680299422048) · [conservas 50 d](https://www.facebook.com/ads/library/?id=2070236950304356)
+- **Landing:** embudo no verificado desde la nube (la API no da URL ni copy). En la PC: ver el checkout, el precio real detrás del «a partir de R$ 3,99» y la escalera de bumps.
+- Score 4/4 (longevidad 54 d ✓; volumen 28 ✓; duplicación ×5-11 por SKU ✓; hueco RO/IT ✓) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+### 🎯 «75 receitas» caseras para perros en fichas + fichas visuales de adiestramiento — Pets.apaixonados BR · `pets/receitas-caseiras-caes` · 2026-12-09 · sesión BR
+- **Qué es:** un recetario de comida casera para perros en formato fichas («VER AS 75 RECEITAS», «VER AS FICHAS DAS RECEITAS»), con un segundo SKU de «fichas visuais de adestramento em casa». El formato probable es PDF. El precio no se ve.
+- **Por qué es ganador:** **25/25 en BR**: todos los ads activos llevan 7 días o más, y el más viejo **62 d** (08-10). Hay 6 fechas de creación hasta el 11-11 (28 d), y «VER AS FICHAS DAS RECEITAS» está duplicado ×10. Página sin persona. Ojo: no subió nada en 4 semanas, o sea que está vivo pero quieto.
+- **Qué hacer:** modelar el recetario en fichas (una ficha por receta, con porciones por peso del perro) y sumar las fichas de adiestramiento como bump. Destino sugerido **Italia, como test**: con ALL, `ricette cane fatte in casa` no mostró ningún vendedor digital en la muestra (solo Edgard & Cooper, una marca de alimento), pero la keyword matchea ancho, así que hay que re-chequear con una búsqueda angosta en la PC. **México está saturado** (Lola Chef Canina 29 ads y varias páginas BR exportando). **Portugal** ya tiene a Tigelacheia.pt (26 ads, 9,90 €, ~4 semanas).
+- **Ads Library:** [BR · Pets.apaixonados](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=558813370647492&search_type=page&media_type=all) · [62 d](https://www.facebook.com/ads/library/?id=1798477874823613) · [más duplicado](https://www.facebook.com/ads/library/?id=28791993443794652)
+- **Landing:** embudo no verificado desde la nube (la API no da URL ni copy). En la PC: ver si es checkout o WhatsApp, el precio y si las fichas son PDF o app.
+- Score 3/4 (longevidad 62 d ✓; volumen 25 ✓; duplicación ×10 ✓; hueco IT sin confirmar ✗) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día BR (2026-12-09, mañana · A huella)**
+- Comunidade Do Direito (1372082775989794) está en **25/≥50** (est. 67), con el más viejo a 19 d: «todos os artigos da Lei X explicados, artigo por artigo» (Inquilinato, Condomínio, Licitações, Planos de Saúde…). Pasa la vara, pero quedó fuera por el tope de 2 y porque es ley brasileña (habría que reescribirla para cada país). Lo lee el próximo C.
+- Farmácia Mapeada (ya tarjeta del 12-11) sigue creciendo: ≥44/≥50 (est. 143), con un ad del 03-11 todavía vivo.
+- Educação Inteligente (1142642775596940) está en 18/≥49 (est. 56), con ~17 fechas: «+200 Atividades passo a passo» (USD).
+- Academia da educação (1029702663570234) está en 16/34, 92 d: «+150 cantigas dos Orixás em PDF». Es un nicho religioso afrobrasileño y no viaja.
+- Engenharia da Reparação (390530547488024) está en 10/23 por fecha (8 estrictos), con manuales de electrónica automotriz (ECU, ABS). Re-medir 2026-12-16.
+- Clube do Passo a Passo (1921938334708186) está en 0/≥50: guías visuales a R$ 10 (mesa de som, abelhas sem ferrão, NR-10, enfermagem), todas lanzadas el 08-09/12. Re-medir 2026-12-16.
+
 BR 2026-12-08 (tarde · B `documentos-psicologo`): nada que pase la vara; se barrió prontuário/evolução, laudos/relatórios/declarações, contratos/termos/LGPD, anamnese/triagem, gestão financeira del consultorio y artes para psicólogos (30 kw).
 
 **Señales del día BR (2026-12-08, tarde · B `documentos-psicologo`)**

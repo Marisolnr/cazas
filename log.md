@@ -245,3 +245,5 @@
 ## [2026-12-08] caza-auto | BR C operadores BR (+16 filas del árbol del lint 06-12) → 2 candidatos a bandeja
 ## [2026-12-08] caza-auto | BR B psicologia/materiais-psicanalise/documentos-psicologo (tarde) → 0 candidatos a bandeja
 ## [2026-12-08] caza-auto | EN B (tarde) ciberseguridad/plantillas-nist/hipaa → 0 candidatos a bandeja
+
+## [2026-12-09] caza-auto | BR A huella → 2 candidatos a bandeja
