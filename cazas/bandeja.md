@@ -26,6 +26,32 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kit profesional de terapia de pareja («+200 Practical Tools», 9 materiales + 5 bonos) — Essential Toolbox for US/GB · `pareja/reconquista-matrimonio/workbooks-conexion` → `kits-para-terapeutas` · 2026-12-09 (tarde) · sesión EN
+- **Qué es:** kit 100% digital para terapeutas de pareja: guía, ficha de ingreso, banco de preguntas, 20 protocolos, 30 ejercicios y checklist de sesión en PDF, planilla editable y cuestionario en Google Forms. **US$ 10**, pago único por Hotmart. Sin marca personal (operador brasileño, paga en BRL).
+- **Por qué es ganador:** **11 en cohorte en US y 11 en GB**, sobre 27 ads con `couples` en el texto (los otros 16 venden sus «500 cartas sistémicas», todas de menos de 7 d). Los 11 son del mismo título, creados el 22-10 (48 d). La página está viva: 145 activos, con SKUs nuevos esta semana. En contra: pasa la vara por un ad, es **una sola tanda** y EspiAd la da en baja (pico de 128, hoy 29).
+- **Qué hacer:** modelar tal cual, a 12-15 €: «tu próxima sesión de pareja, ya preparada». Destino sugerido: **Rumania**; con ALL, los 20 primeros de `terapie cuplu` son consultas, spa y Terapie.app, ningún kit. Antes de decidir, mirar `terapeut` + `fișe` en la PC.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=566815569843368&search_type=page&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=566815569843368&search_type=page&media_type=all)
+- **Landing:** https://aobjetivadigital.com/couples-therapy-kit/ (página de ventas → Hotmart; precios tachados que suman US$ 253, garantía de 14 d). Snapshots: 1446702030860549 · 28643883505303602 · 1763262521400766.
+- Score 3/4 · Decisión: —
+- Evidencia: API; embudo verificado por WebFetch; snapshot no verificado desde la nube (longevidad por API).
+
+### 🎯 Devocional de 5 minutos para matrimonios cristianos — Faith Rooted US/GB · `pareja/reconquista-matrimonio/workbooks-conexion` → `matrimonio-cristiano` · 2026-12-09 (tarde) · sesión EN
+- **Qué es:** un devocional diario para parejas cristianas («5 Minutes a Day for a Better Marriage», «Never Stop Growing Together»). Página de marca, sin nombre de persona. **No se sabe si es PDF o libro impreso**: los textos no dicen «download», «digital» ni «shipping». Precio no visible.
+- **Por qué es ganador:** **30/39 en US** (re-conteo propio) y **29/38 en GB**. Lanza tandas chicas desde el 22-10 (48 d) hasta el 06-12, unas 19 fechas, y deja vivo lo que gana. Todo el arsenal vende la misma oferta.
+- **Qué hacer:** hacerlo como PDF imprimible de 30-52 días, con versión para él y para ella, a 9-12 €. Si es impreso, se convierte igual: el mecanismo es la lectura, no el objeto. Destino sugerido: **Rumania**; con ALL, `devoțional cupluri` y `devoțional căsnicie` traen un solo producto de pareja (Gramma.ro, ad de enero). **Portugal se está abriendo**: Jornada da Palavra ya corre «21 dias» para parejas.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1229719136890035&search_type=page&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1229719136890035&search_type=page&media_type=all)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (formato y precio). Snapshots: 1506042508082400 · 1699228571844538 · 1853993618961244.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+Señales del día EN (tarde, 2026-12-09 · B `pareja/reconquista-matrimonio/workbooks-conexion`):
+- Emma Greene (1402630842932566): ≥44/≥50 en US (225 est.), 0 en GB, con «The Question That Makes Couples Go Quiet». El mismo título corre en Claire Bennett (≥19, 157 est.), The Marriage Journal (460 est.) y Donna Whitfield (597 est.), todas a nombre de personas menos una. El producto no se ve y puede ser físico: abrir un ad en la PC.
+- Laura McGreen - Couple Advices (1220239594513899): ≥14/≥50 en US (65 est.) y en GB (63), infidelidad y celular («Is he on dating apps?», «2-minute test»). Parece quiz o buscador, y la página tiene nombre de persona. Re-medir el 2026-12-16.
+- Emily Johnson (1180418255165226): 14/41 en US, «The Couples Workbook: Free Today». Es un workbook gratis: falta ver qué cobra detrás.
+- Heroic Husband (ya tarjeta 10-11): ≥50/57 en US y 39/39 en GB, con el último ad del 13-11. Sigue vivo.
+- Olivia Parker (1517867751399044): fábrica de currículos para instructores (264 est. en US), con «Premarital Counseling Curriculum for Pastors» ×7. Todo lo visible es del 06 al 08-12: re-medir el 2026-12-16.
+- Printable WITH Lisa: 19/27 en US y 23/32 en GB, pero de pareja solo 2 y 3; el resto es fonética y adolescentes.
+
 ### 🎯 Biblioteca imprimible de yoga para niños y clases de educación física listas («The Kids Yoga Studio» + «The Ready-to-Teach PE Studio») — Everything I Want you To Know US/GB · `manualidades/papercraft-librerias-en` · 2026-12-09 · sesión EN
 - **Qué es:** dos «Studios» imprimibles para docentes y familias que educan en casa: sesiones de yoga para niños armadas y clases de educación física listas para dar. Marca sin cara, con una línea hermana de papercraft (Moving Paper, 3D Origami). Precio no visible por API.
 - **Por qué es ganador:** **36/36 en US y 35/35 en GB** (re-conteo propio; el 03-12 estaba en 24/53). Tiene 7 fechas, del 07-11 al 02-12. Kids Yoga Studio suma 12 en cohorte y PE Studio 10. El ad más viejo de Kids Yoga tiene 24 d (longevidad por API, snapshot no verificado desde la nube). La red Lovely Life (12/32) corre los mismos SKUs, y el operador ya los tradujo a húngaro (07-12) y a griego (15-11).
