@@ -26,6 +26,34 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «The Therapeutic Visual Atlas» (atlas visual de músculos y técnica para masajistas) — Northpage US/GB · `salud-profesional/atlas-esteticos/masaje-tecnicas-corporales` · 2026-12-10 · sesión EN
+- **Qué es:** atlas ilustrado para masajistas: qué músculo hay debajo de la mano, dónde no apretar, de dónde viene el dolor. La misma página vende un segundo tomo para instructoras de Pilates. Todos sus ads en US dicen «pdf» y ninguno «shipping», pero 23 dicen «printed»: confirmar el formato. Precio no visible. Sin cara ni persona.
+- **Por qué es ganador:** **≥50/72 en US** (re-conteo propio: los 50 visibles tienen 7+ días) y **≥50/52 en GB**, en tandas del 16/17-11, 29-11 y 02-12 (23 d). De los 50 de US, 28 se llaman igual que el atlas y 20 son ganchos de masaje. Lo traduce en serie: 764 ads con ALL sumando HU/GR/HR/BG/CZ/TR. En contra: en US no lanza nada desde el 02-12.
+- **Qué hacer:** modelarlo como PDF a 12-15 €, con los ganchos de oficio («el trapecio es solo la tapa», «4 lugares donde nunca se aprieta»). Destino sugerido: **Turquía**: Northpage tiene 0 ads ahí y, con ALL, `masaj atlası` y `masaj anatomi` traen dos rivales chicos (Claire Holloway, Ellerdeki Anatomi). **No llevar a RO/IT/PL/CZ/HU/PT**: Northpage o sus clones (Massage Atlas, Trade Pro Kit, Clara Laurent) ya corren.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=109412195383990&search_type=page&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=109412195383990&search_type=page&media_type=all)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (precio y PDF o impreso). Snapshots: 2126542157954998 · 1658519115971550 · 1172657402026727.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+### 🎯 «120 Cabinet Plans — No Table Saw Needed» (planos de muebles y gabinetes sin sierra de mesa) — SmartLife US/GB · `oficios/planos-muebles-en` (nuevo) · 2026-12-10 · sesión EN
+- **Qué es:** pack de 120 planos de gabinetes para aficionados sin taller completo. Es digital casi seguro: 25 de sus 28 ads dicen «pdf». Precio no visible. Página de marca, sin persona.
+- **Por qué es ganador:** **21/28 en US** (re-conteo propio) y **17/17 en GB**, los 21 con el mismo título. Cuatro tandas: 24-11, 29-11, 30-11 y 01-12 (16 d). Sigue vivo: el 10-12 sumó 3 ads nuevos («See what the plans build») y otra oferta («120 LED setups»). En contra: es joven.
+- **Qué hacer:** modelar tal cual a 9-12 €, con el ángulo «sin sierra de mesa», en medidas métricas y con lista de cortes. Destino sugerido: **Turquía** como test: `dolap planları` con ALL no trae ningún pack (una sola keyword). **Rumania** es segunda opción: Nexa Hogar ya vendió ahí «100 de planuri» a 79 lei en octubre. No a IT ni PL, que ya tienen packs de planos.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1396218093564456&search_type=page&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1396218093564456&search_type=page&media_type=all)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir. Snapshots: 1159139737084732 · 1859174308418748 · 1652368479974161.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+Señales del día EN (mañana, 2026-12-10 · A huella):
+- Handsofjulia (1058634323996151): 45/54 en US y ≥41/54 en GB con «DIY 3D Beaded Animal Patterns» (25 patrones PDF de animalitos en mostacilla, 27 d). Pasa la vara; quedó afuera por el tope de 2. Falta ver si la artesana pone la cara.
+- The Knitter's Treasure Chest (1289737737563235, por fin con page_id): 26/34 en US y ≥40/99 en GB, «5,200 patterns» de tejido a $27 / £20. Pasa la vara; mismo eje que la tarjeta de Crochet Nook.
+- Healing with Carol (853890677801541): 42/48 en US y 41/47 en GB, «200+ Therapy Worksheets» gratis con cargo de procesamiento. Nombre de persona y monto invisible: ver en la PC. Healing with Natasha (591602327373571) corre el mismo molde: 30/30, sin ads nuevos desde el 26-11.
+- Hannah Brooks (1406283189241283): 28/48 en GB y ≥22 en US, imprimibles bíblicos; el producto no se ve.
+- The Bake Academy (105018289372822): 40/42 en US, pero 38 son de una tanda del 02-12 repartida en 5 cursos y libros ($14 a $69). Re-medir el 17-12.
+- Soul Made Press (290857440783698): 26/29 en US; el bundle de tarot solo llega a 11. Molde ya muy copiado.
+- Amy Callahan (1385692727964971): ≥16/122 en US, «My Musicogram» para clases de música, una sola tanda del 26-11. Re-medir el 17-12.
+- Re-medir el 14-12: Learn Sewing (484830338048868, 0/96) y Energy Profitable (720903437767543, 0/63), con la cohorte tapada; Lovely Crafts (1359969960535386, 5/10), fieltro navideño.
+
 ### 🎯 Kit profesional de terapia de pareja («+200 Practical Tools», 9 materiales + 5 bonos) — Essential Toolbox for US/GB · `pareja/reconquista-matrimonio/workbooks-conexion` → `kits-para-terapeutas` · 2026-12-09 (tarde) · sesión EN
 - **Qué es:** kit 100% digital para terapeutas de pareja: guía, ficha de ingreso, banco de preguntas, 20 protocolos, 30 ejercicios y checklist de sesión en PDF, planilla editable y cuestionario en Google Forms. **US$ 10**, pago único por Hotmart. Sin marca personal (operador brasileño, paga en BRL).
 - **Por qué es ganador:** **11 en cohorte en US y 11 en GB**, sobre 27 ads con `couples` en el texto (los otros 16 venden sus «500 cartas sistémicas», todas de menos de 7 d). Los 11 son del mismo título, creados el 22-10 (48 d). La página está viva: 145 activos, con SKUs nuevos esta semana. En contra: pasa la vara por un ad, es **una sola tanda** y EspiAd la da en baja (pico de 128, hoy 29).

@@ -253,3 +253,5 @@
 ## [2026-12-09] caza-auto | BR B psicologia/materiais-psicanalise/psicoterapia-infantil (tarde) → 1 candidatos a bandeja
 
 ## [2026-12-09] caza-auto | EN B pareja/reconquista-matrimonio/workbooks-conexion (tarde) → 2 candidatos a bandeja
+
+## [2026-12-10] caza-auto | EN A huella (US GB) → 2 candidatos a bandeja
