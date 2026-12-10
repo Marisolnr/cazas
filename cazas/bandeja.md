@@ -1212,6 +1212,22 @@ EN 2026-11-09 (mañana): nada que pase la vara; se barrió workbook pdf, study g
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «La sombra» según Jung, en PDF («Descubra o padrão invisível que faz você repetir os mesmos erros») — Cursos Brasil BR · `autoconhecimento/sombra-jung` · 2026-12-10 · sesión BR
+- **Qué es:** un infoproducto de autoconocimiento sobre la «sombra» de Jung, con tres ángulos: el patrón que repetís, lo que proyectás en los otros y las elecciones que prometés no repetir. El copy dice «PDF» en 10 de los 13 ads; en los 3 de «elecciones», no (esos mencionan WhatsApp). El contenido y el precio no se ven.
+- **Por qué es ganador:** **10/13 en BR** de esta oferta (justo en la vara; la página entera, 11/19), con 8 fechas de creación entre el 22-10 y el 03-12 y el más viejo a **48 d**: sube de a 1-3 ads y los deja vivos. Los 13 nombran «sombra» y «Jung», y ninguno dice «frete». Página sin nombre de persona. Ojo: uno de los 10 está en español.
+- **Qué hacer:** modelar un cuaderno PDF con **textos propios** (la obra de Jung sigue con derechos en Europa), 9-15 €, con el ángulo «por qué repetís el mismo error», el más duplicado. Destino sugerido **Grecia, como test**: con ALL, «Jung + sombra» da 24 ads y en los 12 vistos solo hay escuelas de filosofía, librerías y cuentas culturales. Plan B **Rumania** (un vecino: los 6 PDF de filósofos de EduDigital, 27 ads según EspiAd). **Evitar México:** la misma página probó 15 ads y queda 1 vivo. Ya hay jugadores en FR, PT, HU y PL.
+- **Ads Library:** [BR · Cursos Brasil](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=101738848376975&search_type=page&media_type=all) · [48 d, ángulo más duplicado](https://www.facebook.com/ads/library/?id=1003341286116882) · [ángulo «proyectás»](https://www.facebook.com/ads/library/?id=1791107822188496)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (precio, checkout o WhatsApp, y qué trae el PDF).
+- Score 2/4 (longevidad 48 d ✓; volumen 10 ✗; duplicación ×4 ✗; hueco GR ✓ provisorio) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día BR (2026-12-10, mañana · B `autoconhecimento-cadernos`)**
+- El molde de la sombra ya sale de Brasil por otras dos páginas en BRL: [MN Relógios](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=106616671707082&search_type=page&media_type=all) en Francia (3/5; el más viejo, 49 d; en francés y español) y [Lucas Marco](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PT&view_all_page_id=1365279790011526&search_type=page&media_type=all) en Portugal (0/5, desde el 04-12). Re-medir 2026-12-17.
+- Fabiana Tavares (815686988302921) lanzó el 07-12 «+85 fichas de Carl Jung ilustradas»: ≥34 ads vistos, cohorte 0. Re-medir 2026-12-15.
+- Reprograme-se (1099961169859224) 28/28, 79 d, y «ebook» en 20 de sus ads: volumen de sobra, pero sin ads nuevos desde el 21-10 y sin títulos. Posible zombi; ver en la PC qué vende.
+- Descomplicando Temas (1474594255729702) 9/18, PDF por WhatsApp con tema invisible; si no apaga nada, esta noche llega a 18. Re-medir 2026-12-11.
+- PsiOS (ya tarjeta) 20/44: sumó el 03-12 «Atlas das Relações: 120 mapas dos vínculos» ×16, que esta noche cumple 7 días. Re-medir 2026-12-11.
+
 ### 🎯 «101 Leis de Murphy para Crianças» (habilidades para la vida, 3-13 años, para leer o imprimir) — Editora Expert BR · `familia/leis-de-murphy-criancas` · 2026-12-09 (tarde) · sesión BR
 - **Qué es:** un material digital con bonus para padres: enseña habilidades prácticas con «leyes» cortas tipo Murphy, por edades (3-13 y 9-13). El copy dice «digital» e «imprimir» en los 24 ads y «frete» en ninguno. El precio no se ve.
 - **Por qué es ganador:** **24/24 en BR** (23 si se cuenta desde que el ad empezó a entregar), 8 fechas entre el 24-09 y el 02-12, el más viejo **76 d**. El título «101 Leis de Murphy» va ×10. Página sin nombre de persona. Ojo: solo 1 ad nuevo desde el 11-11.

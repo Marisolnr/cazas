@@ -57,3 +57,4 @@
 - 2026-12-08 18:36 BR (tarde): la API devolvió solo títulos (sin URL ni copy): ningún embudo verificable por WebFetch.
 - 2026-12-09 18:36 BR (tarde): la API devolvió solo títulos (sin URL ni copy): ningún embudo verificable por WebFetch.
 - 2026-12-10 06:40 EN (mañana): la API devolvió solo títulos (sin URL ni copy): ningún embudo verificable; HEAD detached al arrancar, resuelto con `git checkout -B main HEAD`.
+- 2026-12-10 06:36 BR: la API devolvió solo títulos (sin URL ni copy): ningún embudo verificable por WebFetch.
