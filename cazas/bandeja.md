@@ -26,6 +26,22 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «150+ Cybersecurity Mind Maps» (mapas mentales de ciberseguridad) — James Carter US/GB · `ciberseguridad/plantillas-nist/estudio-examen` · 2026-12-10 (tarde) · sesión EN
+- **Qué es:** pack de más de 150 mapas mentales de ciberseguridad; los 15 ads mencionan «pdf». Precio no visible. La página lleva nombre de persona, pero el título vende el pack y la cuenta paga en reales: parece fantasma brasileño.
+- **Por qué es ganador:** **10/15 en US** (re-conteo propio, justo en el piso) y 9/12 en GB. Tres tandas: 26-11, 27-11 y 08-12 (14 d), siempre con el mismo título. En contra: es joven y 9 de los 10 son de un solo día.
+- **Qué hacer:** modelarlo en PDF a 9-12 €, para quien empieza en IT o estudia para certificarse, con ejemplos de mapas en el anuncio. Destino sugerido: **Rumania** como test: con ALL solo aparece Hartait (mapas de informática, 2 ads de noviembre, ya apagados), señal de hueco o de que no prendió. **Turquía** es segunda: el formato ya corre, pero para inglés. No a FR, MX, IT ni PL, donde el molde ya pasó.
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=159668520565795&search_type=page&media_type=all) · [GB](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=159668520565795&search_type=page&media_type=all)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (precio y si hay cara). Snapshots: 1461906939378960 · 1840298884034101 · 1699240668273535.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+Señales del día EN (tarde, 2026-12-10 · B ciberseguridad/plantillas-nist/estudio-examen):
+- MindMax Labs (686995664489414): 16/16 en US y 8/8 en GB con «Pass Your CompTIA Security+ SY0-801 Exam» (22 d). Pasa la vara en número, pero no se ve qué entrega: mirar en la PC.
+- FiftyPage.com (1450672144788717): 0/39 en US, 31 de CompTIA lanzados hoy. Re-medir el 17-12.
+- Fenix Library (1455853117614278): guía ilustrada «Networking & cabling in 59 pages», 5/43 en US. Re-medir el 13-12.
+- James Carter y The Code Mass (1096268946903837) lanzaron el 06 y 07-12 «150+ Greek Mythology Maps» y «150+ Catholic Mass Maps»: fábrica de mapas en inglés. Re-medir el 17-12.
+- Posibles zombis, sin ads nuevos en 30 días: Padlock Technologies (redes Cisco, 14/14 US y GB) y ClearPass Exam Guides (PMP, 10/10 US).
+
 ### 🎯 «The Therapeutic Visual Atlas» (atlas visual de músculos y técnica para masajistas) — Northpage US/GB · `salud-profesional/atlas-esteticos/masaje-tecnicas-corporales` · 2026-12-10 · sesión EN
 - **Qué es:** atlas ilustrado para masajistas: qué músculo hay debajo de la mano, dónde no apretar, de dónde viene el dolor. La misma página vende un segundo tomo para instructoras de Pilates. Todos sus ads en US dicen «pdf» y ninguno «shipping», pero 23 dicen «printed»: confirmar el formato. Precio no visible. Sin cara ni persona.
 - **Por qué es ganador:** **≥50/72 en US** (re-conteo propio: los 50 visibles tienen 7+ días) y **≥50/52 en GB**, en tandas del 16/17-11, 29-11 y 02-12 (23 d). De los 50 de US, 28 se llaman igual que el atlas y 20 son ganchos de masaje. Lo traduce en serie: 764 ads con ALL sumando HU/GR/HR/BG/CZ/TR. En contra: en US no lanza nada desde el 02-12.
