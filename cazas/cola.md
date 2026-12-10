@@ -1415,6 +1415,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-10 06:40 | EN | A huella (mañana) | — (huella, US GB) | — | en curso | — |
 | 2026-12-10 06:38 | BR | B perforar (mañana) | psicologia/materiais-psicanalise/autoconhecimento-cadernos | — | en curso | — |
 | 2026-12-09 18:40 | EN | B perforar (tarde) | pareja/reconquista-matrimonio/workbooks-conexion | 6 subnichos, 31 kw US/GB + ALL en los ceros + 5 sondas de destino (PT ×2, RO ×3) y 3 de control (MX, ZA ×2); ~22 páginas contadas (3 subagentes de lectura + re-conteo propio de Faith Rooted US y Essential Toolbox US/GB) + EspiAd + 1 landing | 2 tarjetas (Essential Toolbox for 11 US/11 GB, Faith Rooted 30/39 US), 6 señales | profundo, con 6 hijos superficial; 5 filas de operadores; 1 fila de trampas |
 | 2026-12-09 18:36 | BR | B perforar (tarde) | psicologia/materiais-psicanalise/psicoterapia-infantil | 6 subnichos × 5 kw BR (30, sin ceros) + 4 sueltas + ~40 páginas contadas (3 subagentes de lectura + re-conteo propio de Editora Expert y Nova Era) + 22 sondas de destino con ALL (4.º subagente + propias) | 1 tarjeta (Editora Expert → HR), 6 señales | profundo, con 6 hijos superficial; 1 nodo nuevo; 3 filas de operadores; 1 fila de trampas |
