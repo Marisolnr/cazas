@@ -1437,6 +1437,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-10 18:40 | EN | B perforar (tarde) | ciberseguridad/plantillas-nist/estudio-examen | en curso | — | — |
 | 2026-12-10 18:36 | BR | B perforar (tarde) | mapas-visuais-r10/lab-vet-agro | en curso | — | — |
 | 2026-12-10 06:40 | EN | A huella (mañana) | — (huella, US GB) | 16 huellas (15 pares US/GB + `printable guide` US) + 13 sondas de destino (page_id y keywords con ALL: RO, IT, PL, TR, HU, HR); ~40 páginas contadas (3 subagentes de lectura + re-conteo propio de Northpage y SmartLife US) + EspiAd + 2 búsquedas web | 2 tarjetas (Northpage → TR, SmartLife → TR/RO), 8 señales | 1 nodo nuevo (superficial); 8 filas de operadores; 1 fila de trampas |
 | 2026-12-10 06:38 | BR | B perforar (mañana) | psicologia/materiais-psicanalise/autoconhecimento-cadernos | 6 subnichos × 5 kw BR (30; ALL en 1 cero) + `Jung sombra` y `padrão invisível erros` BR + ~95 páginas contadas (3 subagentes de lectura + re-conteo propio de Cursos Brasil) + 15 sondas de destino con ALL + EspiAd | 1 tarjeta (Cursos Brasil → GR), 5 señales | profundo, con 6 hijos superficial + 1 nodo nuevo (`autoconhecimento/sombra-jung`); 4 filas de operadores; 1 fila de trampas |
