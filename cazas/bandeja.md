@@ -1228,6 +1228,31 @@ EN 2026-11-09 (mañana): nada que pase la vara; se barrió workbook pdf, study g
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «AudioMapa: 10 mapas visuales» (audiología en PDF para fonoaudiólogos y estudiantes) — Murilo Garcia BR · `mapas-visuais-r10/fono-audiologia` (nuevo) · 2026-12-10 (tarde) · sesión BR
+- **Qué es:** un pack de mapas visuales en PDF para leer un audiograma: tipo y grado de pérdida, enmascaramiento, timpanometría y casos clínicos, con un «Plano Completo» de +200 mapas y 4 bonos. El copy nombra precio en reales, pero el número no se ve.
+- **Por qué es ganador:** **≥62/76 en BR** (se vieron 62, todos en cohorte; el ad más nuevo es del 29-11). 73 de los 76 hablan del mismo audiograma. Cinco tandas desde el 08-11, el más viejo a **32 d**, y el título «AudioMapa: 10 mapas visuais» repetido **×42**. Ningún ad dice «frete». Ojo: la página lleva nombre de persona, aunque los títulos venden el producto.
+- **Qué hacer:** modelar el pack con **mapas propios**, a 12-19 €, con el ángulo «del audiograma al informe en 5 pasos». Destino sugerido **Turquía, como test**: «odyoloji» con ALL da 87 ads y en los 12 vistos solo hay clínicas y audífonos; asoma 1 tester probable (Ardent Page Press, 5 ads del 04-12). Plan B **Bulgaria** (ninguno a la vista entre 8 de 36). **La ventana se cierra**: ya hay testers en IT, RO, PL, HU, GR, NL y en el hispano.
+- **Ads Library:** [BR · Murilo Garcia](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=921415614393337&search_type=page&media_type=all) · [el más viejo, 32 d](https://www.facebook.com/ads/library/?id=1136322545537746) · [título más duplicado](https://www.facebook.com/ads/library/?id=1502821848470915)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (precio, checkout y si aparece la cara del dueño).
+- Score 3/4 (longevidad 32 d ✗; volumen ≥62 ✓; duplicación ×42 ✓; hueco TR ✓ provisorio) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+### 🎯 Atlas de hematología en e-book — Atlas em Hematologia BR · `mapas-visuais-r10/lab-vet-agro/analises-clinicas` · 2026-12-10 (tarde) · sesión BR
+- **Qué es:** un atlas de hematología, parece que digital: «e-book» aparece en 7 de los 31 ads y «digital» en 5; «frete», «físico» y «envio», en ninguno. La sonda «atlas» da 31 de 31, pero es también el nombre de la página. El contenido y el precio no se ven.
+- **Por qué es ganador:** **31/31 en BR**, 9 fechas entre el 02-06 y el 01-12. Los 7 primeros llevan **192 d** y 21 de los 31 son de noviembre y diciembre: deja vivo lo viejo y sigue sumando. Página con nombre de producto, sin persona.
+- **Qué hacer:** modelar un atlas para estudiantes y técnicos de laboratorio, a 15-25 €, con **ilustraciones propias o imágenes con licencia** (las microfotografías ajenas tienen derechos). Destino sugerido **Turquía, como test**: «hematoloji atlası» da 0 con ALL; «hematoloji laboratuvar», 3 ads, uno de ellos una guía de laboratorio (LABCORE). Plan B **Italia**, por confirmar: «ematologia» trae mucho ruido. Evitar **Rumania**, donde ya asoma un tester.
+- **Ads Library:** [BR · Atlas em Hematologia](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=489819421391291&search_type=page&media_type=all) · [192 d](https://www.facebook.com/ads/library/?id=2017629608837019) · [el más nuevo, 01-12](https://www.facebook.com/ads/library/?id=1156446567130815)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (que sea digital, precio, y si vende un profesor o médico con su cara).
+- Score 2/4 (longevidad 192 d ✓; volumen 31 ✗; duplicación: títulos genéricos, no comprobable ✗; hueco TR ✓ provisorio) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día BR (2026-12-10, tarde · B `lab-vet-agro`)**
+- [CowZoot](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=110025000814803&search_type=page&media_type=all): guía visual para evaluar bovinos de corte, 23/23 a 44 d, pero sin ads nuevos de esa guía desde el 06-11 y ya clonada en español (Ryan Mitchell, 05-12). Re-medir 2026-12-17.
+- [Estudante do Campo](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1133851959810452&search_type=page&media_type=all): «120 Mapas Visuais de IATF» (inseminación bovina), 20/24, pero de solo 10 d y 14 de una misma fecha. Re-medir 2026-12-17.
+- [Biologia Na Prática](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1232854406588902&search_type=page&media_type=all): slides para profesores, 15/18 a 84 d; destinos ya ocupados en MX, IT, RO y PT.
+- Mapa do Pronaf (1489264317600600) 0/34, todo una oferta y desde el 04-12, pero atada a una ley brasileña. Re-medir 2026-12-15.
+- Descomplicando Temas (1474594255729702) llegó a 18/18, como se esperaba, con 17 d; el tema del PDF sigue sin verse: verificar en la PC.
+
 ### 🎯 «La sombra» según Jung, en PDF («Descubra o padrão invisível que faz você repetir os mesmos erros») — Cursos Brasil BR · `autoconhecimento/sombra-jung` · 2026-12-10 · sesión BR
 - **Qué es:** un infoproducto de autoconocimiento sobre la «sombra» de Jung, con tres ángulos: el patrón que repetís, lo que proyectás en los otros y las elecciones que prometés no repetir. El copy dice «PDF» en 10 de los 13 ads; en los 3 de «elecciones», no (esos mencionan WhatsApp). El contenido y el precio no se ven.
 - **Por qué es ganador:** **10/13 en BR** de esta oferta (justo en la vara; la página entera, 11/19), con 8 fechas de creación entre el 22-10 y el 03-12 y el más viejo a **48 d**: sube de a 1-3 ads y los deja vivos. Los 13 nombran «sombra» y «Jung», y ninguno dice «frete». Página sin nombre de persona. Ojo: uno de los 10 está en español.

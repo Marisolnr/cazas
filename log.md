@@ -257,3 +257,4 @@
 ## [2026-12-10] caza-auto | EN A huella (US GB) → 2 candidatos a bandeja
 ## [2026-12-10] caza-auto | BR B psicologia/materiais-psicanalise/autoconhecimento-cadernos → 1 candidatos a bandeja
 ## [2026-12-10] caza-auto | EN B ciberseguridad/plantillas-nist/estudio-examen (tarde) → 1 candidatos a bandeja
+## [2026-12-10] caza-auto | BR B mapas-visuais-r10/lab-vet-agro (tarde) → 2 candidatos a bandeja

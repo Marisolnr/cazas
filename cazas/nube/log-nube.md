@@ -60,3 +60,4 @@
 - 2026-12-10 06:36 BR: la API devolvió solo títulos (sin URL ni copy): ningún embudo verificable por WebFetch.
 - 2026-12-10 06:50 BR: conflicto de rebase en cola.md, log.md y log-nube.md con la corrida EN de la mañana; resuelto conservando las dos versiones y borrando las dos líneas «en curso» ya completadas.
 - 2026-12-10 18:40 EN (tarde): la API devolvió solo títulos (sin URL ni copy): ningún embudo verificable por WebFetch; HEAD detached al arrancar, resuelto con `git checkout -B main HEAD`.
+- 2026-12-10 18:36 BR (tarde): la API devolvió solo títulos (sin URL ni copy): ningún embudo verificable por WebFetch.
