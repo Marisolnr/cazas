@@ -26,6 +26,15 @@ histórico.
 
 <!-- TARJETAS-EN: la sesión EN inserta sus tarjetas del día justo debajo de esta línea -->
 
+EN 2026-12-11 (mañana): nada que pase la vara; se barrió `ciberseguridad/plantillas-nist/soc2-politicas` en 6 subnichos (SOC 2 para startups, manual de empleado y RR.HH., políticas IT para pymes, contratos y legales, checklists de cumplimiento, concientización en seguridad) con 30 keywords × US/GB.
+
+Señales del día EN (mañana, 2026-12-11 · B ciberseguridad/plantillas-nist/soc2-politicas):
+- Church Policy (970254406178327): sigue madurando, 18/31 en US (tanda del 01-12 viva, más tandas del 07 y 09-12); GB en 0. Ya fue tarjeta el 25-11.
+- The Contract Shop (1528468127224861): 13/13 en US, pero es una sola tanda (17-11) y ticket alto ($495, contratos de abogado). No es bajo ticket.
+- Amy Nesheim (106373821175402): 12/20 en US con plantillas legales para sitio web a $37 (43 d), pero la página es su nombre: marca personal.
+- Dragon Fire Method (163589696835008): volvió con 0/18 en US y 0/17 en GB (finanzas, políticas contables, proyectos, IT; en EN/ES/FR). El bundle de seguridad sigue apagado. Re-medir el 18-12.
+- Olivia Parker (1517867751399044): el «Forklift Train-the-Trainer Kit» tiene 11 ads en US, todos del 07-12. Sigue en churn; re-medir el 15-12.
+
 ### 🎯 «150+ Cybersecurity Mind Maps» (mapas mentales de ciberseguridad) — James Carter US/GB · `ciberseguridad/plantillas-nist/estudio-examen` · 2026-12-10 (tarde) · sesión EN
 - **Qué es:** pack de más de 150 mapas mentales de ciberseguridad; los 15 ads mencionan «pdf». Precio no visible. La página lleva nombre de persona, pero el título vende el pack y la cuenta paga en reales: parece fantasma brasileño.
 - **Por qué es ganador:** **10/15 en US** (re-conteo propio, justo en el piso) y 9/12 en GB. Tres tandas: 26-11, 27-11 y 08-12 (14 d), siempre con el mismo título. En contra: es joven y 9 de los 10 son de un solo día.
